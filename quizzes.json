@@ -1,5 +1,2689 @@
 [
  {
+  "category": "Animals",
+  "hook": "Can you beat 4/5?",
+  "questions": [
+   {
+    "question": "Which bird can fly backwards?",
+    "options": [
+     "Hummingbird",
+     "Eagle",
+     "Parrot"
+    ],
+    "answer_index": 0,
+    "reveal": "The hummingbird! The only bird that truly can.",
+    "image_prompt": "colorful birds in a jungle"
+   },
+   {
+    "question": "What do giant pandas mostly eat?",
+    "options": [
+     "Fish",
+     "Bamboo",
+     "Fruit"
+    ],
+    "answer_index": 1,
+    "reveal": "Bamboo! They eat for up to 12 hours a day.",
+    "image_prompt": "misty green mountains"
+   },
+   {
+    "question": "Which animal has fingerprints almost like ours?",
+    "options": [
+     "Dog",
+     "Cat",
+     "Koala"
+    ],
+    "answer_index": 2,
+    "reveal": "Koalas! Their prints look remarkably like human ones.",
+    "image_prompt": "a magnifying glass over a fingerprint"
+   },
+   {
+    "question": "What is a baby kangaroo called?",
+    "options": [
+     "Cub",
+     "Joey",
+     "Kit"
+    ],
+    "answer_index": 1,
+    "reveal": "A joey! It grows up in its mother's pouch.",
+    "image_prompt": "australian outback at sunrise"
+   },
+   {
+    "question": "What is the fastest land animal?",
+    "options": [
+     "Cheetah",
+     "Lion",
+     "Horse"
+    ],
+    "answer_index": 0,
+    "reveal": "The cheetah! Over 100 km/h in short bursts.",
+    "image_prompt": "an african savanna at sunset"
+   }
+  ]
+ },
+ {
+  "category": "Facts",
+  "hook": "These facts sound fake. They're not.",
+  "questions": [
+   {
+    "question": "Which is older?",
+    "options": [
+     "The Aztec Empire",
+     "Oxford University",
+     "They started the same year"
+    ],
+    "answer_index": 1,
+    "reveal": "Oxford! Teaching began there around 1096. The Aztecs founded Tenochtitlan in 1325.",
+    "image_prompt": "old university library"
+   },
+   {
+    "question": "What appeared on Earth first?",
+    "options": [
+     "Trees",
+     "Sharks",
+     "Same time"
+    ],
+    "answer_index": 1,
+    "reveal": "Sharks! About 450 million years ago. Trees came around 385 million years ago.",
+    "image_prompt": "shark underwater"
+   },
+   {
+    "question": "When was Nintendo founded?",
+    "options": [
+     "1889",
+     "1977",
+     "1949"
+    ],
+    "answer_index": 0,
+    "reveal": "1889! It started by making playing cards.",
+    "image_prompt": "playing cards table"
+   },
+   {
+    "question": "Were woolly mammoths alive when the Great Pyramid was built?",
+    "options": [
+     "Only in Egypt",
+     "No",
+     "Yes"
+    ],
+    "answer_index": 2,
+    "reveal": "Yes! A small group survived on Wrangel Island until about 4,000 years ago.",
+    "image_prompt": "snowy tundra"
+   },
+   {
+    "question": "What can honey bees learn to recognize?",
+    "options": [
+     "Nothing at all",
+     "Only colors",
+     "Human faces"
+    ],
+    "answer_index": 2,
+    "reveal": "Human faces! Experiments show bees can learn to recognize faces.",
+    "image_prompt": "honey bee flower"
+   }
+  ]
+ },
+ {
+  "category": "Human body",
+  "hook": "Your body is doing WHAT?",
+  "questions": [
+   {
+    "question": "How many times does your heart beat in an average lifetime?",
+    "options": [
+     "About 3 million",
+     "About 3 billion",
+     "About 3 trillion"
+    ],
+    "answer_index": 1,
+    "reveal": "About 3 billion beats!",
+    "image_prompt": "red heart love"
+   },
+   {
+    "question": "About how much of an adult's body is water?",
+    "options": [
+     "About 60%",
+     "About 30%",
+     "About 90%"
+    ],
+    "answer_index": 0,
+    "reveal": "About 60%!",
+    "image_prompt": "glass of water"
+   },
+   {
+    "question": "How often does your stomach lining renew itself?",
+    "options": [
+     "Every few years",
+     "Every few days",
+     "Every few months"
+    ],
+    "answer_index": 1,
+    "reveal": "Every few days, so your stomach doesn't digest itself!",
+    "image_prompt": "healthy food plate"
+   },
+   {
+    "question": "What are babies born without?",
+    "options": [
+     "Fingerprints",
+     "Taste buds",
+     "Bony kneecaps"
+    ],
+    "answer_index": 2,
+    "reveal": "Bony kneecaps! They start as cartilage and harden over the years.",
+    "image_prompt": "baby feet"
+   },
+   {
+    "question": "Which grow faster?",
+    "options": [
+     "Toenails",
+     "Same speed",
+     "Fingernails"
+    ],
+    "answer_index": 2,
+    "reveal": "Fingernails! They grow about twice as fast as toenails.",
+    "image_prompt": "hands manicure"
+   }
+  ]
+ },
+ {
+  "category": "Animals",
+  "hook": "Animals with actual superpowers",
+  "questions": [
+   {
+    "question": "Which animal survived being exposed to outer space?",
+    "options": [
+     "Cockroach",
+     "Tardigrade",
+     "Ant"
+    ],
+    "answer_index": 1,
+    "reveal": "The tardigrade! These tiny water bears survived space exposure in 2007.",
+    "image_prompt": "microscope laboratory"
+   },
+   {
+    "question": "An ostrich's eye is bigger than its...",
+    "options": [
+     "Brain",
+     "Egg",
+     "Heart"
+    ],
+    "answer_index": 0,
+    "reveal": "Its brain!",
+    "image_prompt": "ostrich head"
+   },
+   {
+    "question": "Which mammal is pregnant the longest?",
+    "options": [
+     "Blue whale",
+     "Elephant",
+     "Giraffe"
+    ],
+    "answer_index": 1,
+    "reveal": "The elephant! Almost 22 months.",
+    "image_prompt": "baby elephant"
+   },
+   {
+    "question": "What can an axolotl regrow?",
+    "options": [
+     "Limbs and even parts of its brain",
+     "Only its tail",
+     "Nothing"
+    ],
+    "answer_index": 0,
+    "reveal": "Limbs, spinal cord, even parts of the heart and brain!",
+    "image_prompt": "axolotl"
+   },
+   {
+    "question": "What can crows remember for years?",
+    "options": [
+     "Only colors",
+     "Nothing after a day",
+     "Human faces"
+    ],
+    "answer_index": 2,
+    "reveal": "Human faces! Crows remember people who threatened them.",
+    "image_prompt": "black crow"
+   }
+  ]
+ },
+ {
+  "category": "Space",
+  "hook": "Space facts that break your brain",
+  "questions": [
+   {
+    "question": "How long is a day on Mars?",
+    "options": [
+     "About 24.6 hours",
+     "About 12 hours",
+     "About 48 hours"
+    ],
+    "answer_index": 0,
+    "reveal": "About 24 hours 37 minutes, very close to ours!",
+    "image_prompt": "mars red planet"
+   },
+   {
+    "question": "How many Earths could fit inside the Sun?",
+    "options": [
+     "About 1,000",
+     "About 1 billion",
+     "About 1.3 million"
+    ],
+    "answer_index": 2,
+    "reveal": "About 1.3 million!",
+    "image_prompt": "sun solar flare"
+   },
+   {
+    "question": "How long can footprints last on the Moon?",
+    "options": [
+     "Millions of years",
+     "A few years",
+     "A few days"
+    ],
+    "answer_index": 0,
+    "reveal": "Millions of years. There's no wind or rain to erase them.",
+    "image_prompt": "moon surface"
+   },
+   {
+    "question": "Which planet is the hottest?",
+    "options": [
+     "Mars",
+     "Mercury",
+     "Venus"
+    ],
+    "answer_index": 2,
+    "reveal": "Venus! Its thick air traps heat at about 465 C, even though Mercury is closer to the Sun.",
+    "image_prompt": "orange planet"
+   },
+   {
+    "question": "Why is space silent?",
+    "options": [
+     "It's too cold",
+     "No air to carry sound",
+     "Sound is too fast"
+    ],
+    "answer_index": 1,
+    "reveal": "No air! Sound needs something to travel through.",
+    "image_prompt": "astronaut space"
+   }
+  ]
+ },
+ {
+  "category": "Words",
+  "hook": "Words with SECRET meanings",
+  "questions": [
+   {
+    "question": "The word 'robot' comes from a word meaning...",
+    "options": [
+     "Metal man",
+     "Thinking machine",
+     "Forced labor"
+    ],
+    "answer_index": 2,
+    "reveal": "Forced labor! From Czech 'robota', in a 1920 play.",
+    "image_prompt": "toy robot"
+   },
+   {
+    "question": "'Muscle' comes from Latin for...",
+    "options": [
+     "Strong arm",
+     "Little mouse",
+     "Meat"
+    ],
+    "answer_index": 1,
+    "reveal": "Little mouse! Flexing looked like a mouse moving under the skin.",
+    "image_prompt": "athlete flexing"
+   },
+   {
+    "question": "'Disaster' originally meant...",
+    "options": [
+     "Bad star",
+     "Big storm",
+     "Broken city"
+    ],
+    "answer_index": 0,
+    "reveal": "Bad star! People blamed the stars for bad luck.",
+    "image_prompt": "starry night sky"
+   },
+   {
+    "question": "The sandwich is named after...",
+    "options": [
+     "An English earl",
+     "A town in Italy",
+     "A famous baker"
+    ],
+    "answer_index": 0,
+    "reveal": "John Montagu, the 4th Earl of Sandwich!",
+    "image_prompt": "sandwich"
+   },
+   {
+    "question": "'Quarantine' comes from Italian for...",
+    "options": [
+     "Closed door",
+     "Sick house",
+     "Forty days"
+    ],
+    "answer_index": 2,
+    "reveal": "Forty days! Ships in Venice waited 40 days before landing.",
+    "image_prompt": "old harbor boats"
+   }
+  ]
+ },
+ {
+  "category": "Money",
+  "hook": "Money facts nobody tells you",
+  "questions": [
+   {
+    "question": "Which currency is traded the most in the world?",
+    "options": [
+     "Chinese yuan",
+     "US dollar",
+     "Euro"
+    ],
+    "answer_index": 1,
+    "reveal": "The US dollar! It's on one side of most currency trades.",
+    "image_prompt": "dollar bills"
+   },
+   {
+    "question": "Which company made the first handheld mobile phone call?",
+    "options": [
+     "Motorola",
+     "Apple",
+     "Nokia"
+    ],
+    "answer_index": 0,
+    "reveal": "Motorola! Martin Cooper made the call in 1973.",
+    "image_prompt": "old mobile phone"
+   },
+   {
+    "question": "How much did the Apple I computer cost in 1976?",
+    "options": [
+     "$2,500",
+     "$99",
+     "$666.66"
+    ],
+    "answer_index": 2,
+    "reveal": "$666.66!",
+    "image_prompt": "vintage computer"
+   },
+   {
+    "question": "Did a US penny cost more than 1 cent to make?",
+    "options": [
+     "Yes",
+     "No",
+     "Exactly one cent"
+    ],
+    "answer_index": 0,
+    "reveal": "Yes! It cost about 3 cents, and the US stopped minting pennies in 2025.",
+    "image_prompt": "copper coins"
+   },
+   {
+    "question": "The first coins, in ancient Lydia, were made of...",
+    "options": [
+     "Iron",
+     "Bronze",
+     "Electrum"
+    ],
+    "answer_index": 2,
+    "reveal": "Electrum, a natural mix of gold and silver!",
+    "image_prompt": "ancient gold coins"
+   }
+  ]
+ },
+ {
+  "category": "Food",
+  "hook": "Your food has been lying to you",
+  "questions": [
+   {
+    "question": "Peanuts are actually...",
+    "options": [
+     "Tree nuts",
+     "Fruits",
+     "Legumes"
+    ],
+    "answer_index": 2,
+    "reveal": "Legumes, like beans and peas!",
+    "image_prompt": "peanuts"
+   },
+   {
+    "question": "Botanically, bananas are...",
+    "options": [
+     "Vegetables",
+     "Berries",
+     "Not fruit at all"
+    ],
+    "answer_index": 1,
+    "reveal": "Berries! And strawberries are not.",
+    "image_prompt": "bananas"
+   },
+   {
+    "question": "Which fruit floats because it's about 25% air?",
+    "options": [
+     "Apple",
+     "Grape",
+     "Mango"
+    ],
+    "answer_index": 0,
+    "reveal": "The apple! That's why apple bobbing works.",
+    "image_prompt": "apples water"
+   },
+   {
+    "question": "What color were carrots originally?",
+    "options": [
+     "Orange",
+     "Green",
+     "Purple or yellow"
+    ],
+    "answer_index": 2,
+    "reveal": "Purple or yellow! Orange carrots became popular in the Netherlands around the 1600s.",
+    "image_prompt": "colorful carrots"
+   },
+   {
+    "question": "Where was the Caesar salad invented?",
+    "options": [
+     "Mexico",
+     "Italy",
+     "Greece"
+    ],
+    "answer_index": 0,
+    "reveal": "Mexico! In Tijuana, by Caesar Cardini, in 1924.",
+    "image_prompt": "caesar salad"
+   }
+  ]
+ },
+ {
+  "category": "Inventions",
+  "hook": "Invented by accident. All 5.",
+  "questions": [
+   {
+    "question": "Penicillin was discovered because...",
+    "options": [
+     "Mold grew on a forgotten dish",
+     "A scientist had a dream",
+     "A lab exploded"
+    ],
+    "answer_index": 0,
+    "reveal": "Alexander Fleming noticed mold killing bacteria on a dish in 1928.",
+    "image_prompt": "petri dish laboratory"
+   },
+   {
+    "question": "Who invented the popsicle?",
+    "options": [
+     "A scientist",
+     "A chef",
+     "An 11-year-old boy"
+    ],
+    "answer_index": 2,
+    "reveal": "Frank Epperson, 11, left his drink outside overnight in 1905!",
+    "image_prompt": "ice popsicles"
+   },
+   {
+    "question": "Super glue was discovered while making...",
+    "options": [
+     "Toys",
+     "Clear gun sights",
+     "Shoes"
+    ],
+    "answer_index": 1,
+    "reveal": "Clear plastic gun sights in World War II. It stuck to everything!",
+    "image_prompt": "glue tube"
+   },
+   {
+    "question": "Play-Doh was first sold as...",
+    "options": [
+     "Bread dough",
+     "Wallpaper cleaner",
+     "Toothpaste"
+    ],
+    "answer_index": 1,
+    "reveal": "Wallpaper cleaner!",
+    "image_prompt": "colorful modeling clay"
+   },
+   {
+    "question": "Corn flakes came from...",
+    "options": [
+     "A cereal contest",
+     "A farmer's recipe",
+     "Cooked wheat left out by accident"
+    ],
+    "answer_index": 2,
+    "reveal": "The Kellogg brothers left cooked wheat out, then rolled it into flakes!",
+    "image_prompt": "cereal bowl"
+   }
+  ]
+ },
+ {
+  "category": "Geography",
+  "hook": "Geography that makes NO sense",
+  "questions": [
+   {
+    "question": "Which country has the most time zones?",
+    "options": [
+     "France",
+     "Russia",
+     "USA"
+    ],
+    "answer_index": 0,
+    "reveal": "France! With its overseas territories it has 12.",
+    "image_prompt": "world clocks"
+   },
+   {
+    "question": "Which is bigger?",
+    "options": [
+     "Russia",
+     "Africa",
+     "They're equal"
+    ],
+    "answer_index": 1,
+    "reveal": "Africa! It's almost twice the size of Russia.",
+    "image_prompt": "africa savanna"
+   },
+   {
+    "question": "Which country has the most islands?",
+    "options": [
+     "Sweden",
+     "Indonesia",
+     "Philippines"
+    ],
+    "answer_index": 0,
+    "reveal": "Sweden! Over 260,000 islands.",
+    "image_prompt": "sweden archipelago"
+   },
+   {
+    "question": "Which country has no permanent rivers?",
+    "options": [
+     "Morocco",
+     "Egypt",
+     "Saudi Arabia"
+    ],
+    "answer_index": 2,
+    "reveal": "Saudi Arabia!",
+    "image_prompt": "desert dunes"
+   },
+   {
+    "question": "Is Reno, Nevada west of Los Angeles?",
+    "options": [
+     "No",
+     "Yes",
+     "Exactly the same"
+    ],
+    "answer_index": 1,
+    "reveal": "Yes! Reno is further west than LA.",
+    "image_prompt": "road map"
+   }
+  ]
+ },
+ {
+  "category": "Morocco",
+  "hook": "Moroccans, prove it: 5/5",
+  "questions": [
+   {
+    "question": "What is the highest peak in North Africa?",
+    "options": [
+     "Kilimanjaro",
+     "Toubkal",
+     "Mount Ayachi"
+    ],
+    "answer_index": 1,
+    "reveal": "Jbel Toubkal, about 4,167 m!",
+    "image_prompt": "snowy mountain peak"
+   },
+   {
+    "question": "Which Moroccan city is called the Blue Pearl?",
+    "options": [
+     "Fez",
+     "Essaouira",
+     "Chefchaouen"
+    ],
+    "answer_index": 2,
+    "reveal": "Chefchaouen!",
+    "image_prompt": "blue painted street"
+   },
+   {
+    "question": "About how tall is the Hassan II Mosque minaret?",
+    "options": [
+     "About 50 m",
+     "About 210 m",
+     "About 500 m"
+    ],
+    "answer_index": 1,
+    "reveal": "About 210 m, one of the tallest minarets in the world!",
+    "image_prompt": "mosque ocean"
+   },
+   {
+    "question": "In what year did Morocco become independent?",
+    "options": [
+     "1956",
+     "1962",
+     "1945"
+    ],
+    "answer_index": 0,
+    "reveal": "1956!",
+    "image_prompt": "historic city gate"
+   },
+   {
+    "question": "Was the 1942 film Casablanca shot in Casablanca?",
+    "options": [
+     "No, in California",
+     "Partly in Rabat",
+     "Yes"
+    ],
+    "answer_index": 0,
+    "reveal": "No! It was filmed almost entirely in California.",
+    "image_prompt": "old cinema"
+   }
+  ]
+ },
+ {
+  "category": "Ocean",
+  "hook": "The ocean is weirder than space",
+  "questions": [
+   {
+    "question": "Where does about half of the oxygen we breathe come from?",
+    "options": [
+     "Grasslands",
+     "Ocean plankton",
+     "Rainforests"
+    ],
+    "answer_index": 1,
+    "reveal": "Ocean plankton! Tiny sea organisms make about half of it.",
+    "image_prompt": "ocean waves"
+   },
+   {
+    "question": "How long have jellyfish existed?",
+    "options": [
+     "Over 500 million years",
+     "About 10 million years",
+     "About 1 million years"
+    ],
+    "answer_index": 0,
+    "reveal": "Over 500 million years, long before dinosaurs!",
+    "image_prompt": "jellyfish"
+   },
+   {
+    "question": "Which fish can walk and climb out of the water?",
+    "options": [
+     "Tuna",
+     "Mudskipper",
+     "Clownfish"
+    ],
+    "answer_index": 1,
+    "reveal": "The mudskipper! It uses its fins like legs.",
+    "image_prompt": "mudskipper"
+   },
+   {
+    "question": "Why do sea otters hold hands while sleeping?",
+    "options": [
+     "So they don't drift apart",
+     "To stay warm",
+     "To hide from sharks"
+    ],
+    "answer_index": 0,
+    "reveal": "So they don't drift apart!",
+    "image_prompt": "sea otter"
+   },
+   {
+    "question": "A whale shark is a...",
+    "options": [
+     "Dolphin",
+     "Whale",
+     "Shark"
+    ],
+    "answer_index": 2,
+    "reveal": "A shark, and the biggest fish in the world!",
+    "image_prompt": "whale shark"
+   }
+  ]
+ },
+ {
+  "category": "History",
+  "hook": "History lied to you",
+  "questions": [
+   {
+    "question": "How tall was Napoleon?",
+    "options": [
+     "Very tall",
+     "Average height",
+     "Very short"
+    ],
+    "answer_index": 1,
+    "reveal": "About 1.69 m, average for his time. The 'short' myth came from British cartoons.",
+    "image_prompt": "old castle"
+   },
+   {
+    "question": "Did Vikings wear horned helmets?",
+    "options": [
+     "Only kings",
+     "No",
+     "Yes"
+    ],
+    "answer_index": 1,
+    "reveal": "No! That image came from 1800s costumes.",
+    "image_prompt": "viking ship"
+   },
+   {
+    "question": "What came first?",
+    "options": [
+     "Same year",
+     "The match",
+     "The lighter"
+    ],
+    "answer_index": 2,
+    "reveal": "The lighter! Dobereiner's lamp (1823) came before friction matches (1826).",
+    "image_prompt": "matches flame"
+   },
+   {
+    "question": "The Great Pyramid was the world's tallest building for about...",
+    "options": [
+     "3,800 years",
+     "100 years",
+     "500 years"
+    ],
+    "answer_index": 0,
+    "reveal": "About 3,800 years!",
+    "image_prompt": "great pyramid giza"
+   },
+   {
+    "question": "What came first?",
+    "options": [
+     "Calculus",
+     "Same decade",
+     "Harvard University"
+    ],
+    "answer_index": 2,
+    "reveal": "Harvard (1636)! Calculus came decades later.",
+    "image_prompt": "university campus"
+   }
+  ]
+ },
+ {
+  "category": "Tech",
+  "hook": "Tech history: only geeks get 5/5",
+  "questions": [
+   {
+    "question": "What was the first computer 'bug'?",
+    "options": [
+     "A virus",
+     "A real moth",
+     "A typo"
+    ],
+    "answer_index": 1,
+    "reveal": "A real moth, found in a Harvard computer in 1947!",
+    "image_prompt": "moth insect"
+   },
+   {
+    "question": "The first YouTube video shows...",
+    "options": [
+     "Elephants at a zoo",
+     "A song",
+     "A cat"
+    ],
+    "answer_index": 0,
+    "reveal": "'Me at the zoo', in front of elephants, 2005!",
+    "image_prompt": "elephants zoo"
+   },
+   {
+    "question": "When was the first text message sent?",
+    "options": [
+     "1992",
+     "1985",
+     "2001"
+    ],
+    "answer_index": 0,
+    "reveal": "1992! It said 'Merry Christmas'.",
+    "image_prompt": "old phone keypad"
+   },
+   {
+    "question": "How much RAM did Apollo 11's computer have?",
+    "options": [
+     "About 4 MB",
+     "About 4 KB",
+     "About 4 GB"
+    ],
+    "answer_index": 1,
+    "reveal": "About 4 KB, less than one photo on your phone!",
+    "image_prompt": "rocket launch"
+   },
+   {
+    "question": "What was Google's original name?",
+    "options": [
+     "SearchIt",
+     "Googly",
+     "BackRub"
+    ],
+    "answer_index": 2,
+    "reveal": "BackRub!",
+    "image_prompt": "computer keyboard"
+   }
+  ]
+ },
+ {
+  "category": "Nature",
+  "hook": "Nature records you won't believe",
+  "questions": [
+   {
+    "question": "How old is the oldest known living tree?",
+    "options": [
+     "About 4,800 years",
+     "About 50,000 years",
+     "About 500 years"
+    ],
+    "answer_index": 0,
+    "reveal": "About 4,800 years! A bristlecone pine in California.",
+    "image_prompt": "ancient twisted tree"
+   },
+   {
+    "question": "How often does lightning strike Earth?",
+    "options": [
+     "About once an hour",
+     "About 45 times a second",
+     "About once a minute"
+    ],
+    "answer_index": 1,
+    "reveal": "About 45 times every second!",
+    "image_prompt": "lightning storm"
+   },
+   {
+    "question": "What is the driest non-polar desert on Earth?",
+    "options": [
+     "Atacama",
+     "Sahara",
+     "Gobi"
+    ],
+    "answer_index": 0,
+    "reveal": "The Atacama in Chile!",
+    "image_prompt": "dry desert landscape"
+   },
+   {
+    "question": "Rainbows are actually...",
+    "options": [
+     "Half circles",
+     "Straight lines",
+     "Full circles"
+    ],
+    "answer_index": 2,
+    "reveal": "Full circles! From a plane you can see the whole ring.",
+    "image_prompt": "rainbow"
+   },
+   {
+    "question": "How old is Earth?",
+    "options": [
+     "About 100 million years",
+     "About 10,000 years",
+     "About 4.5 billion years"
+    ],
+    "answer_index": 2,
+    "reveal": "About 4.5 billion years!",
+    "image_prompt": "planet earth"
+   }
+  ]
+ },
+ {
+  "category": "Sports",
+  "hook": "Sports facts even fans miss",
+  "questions": [
+   {
+    "question": "How long was the longest tennis match ever?",
+    "options": [
+     "Over 2 days",
+     "About 5 hours",
+     "Over 11 hours"
+    ],
+    "answer_index": 2,
+    "reveal": "Over 11 hours, at Wimbledon in 2010!",
+    "image_prompt": "tennis court"
+   },
+   {
+    "question": "Olympic gold medals are mostly made of...",
+    "options": [
+     "Silver",
+     "Gold",
+     "Bronze"
+    ],
+    "answer_index": 0,
+    "reveal": "Silver! With gold plating on top.",
+    "image_prompt": "gold medal"
+   },
+   {
+    "question": "How many dimples does a golf ball usually have?",
+    "options": [
+     "300 to 500",
+     "About 1,000",
+     "About 50"
+    ],
+    "answer_index": 0,
+    "reveal": "Usually 300 to 500!",
+    "image_prompt": "golf ball"
+   },
+   {
+    "question": "Which sport has been played on the Moon?",
+    "options": [
+     "Football",
+     "Tennis",
+     "Golf"
+    ],
+    "answer_index": 2,
+    "reveal": "Golf! Alan Shepard hit golf balls there in 1971.",
+    "image_prompt": "golf course"
+   },
+   {
+    "question": "Why were the Olympic ring colors chosen?",
+    "options": [
+     "They were random",
+     "Every flag had at least one",
+     "Sponsors picked them"
+    ],
+    "answer_index": 1,
+    "reveal": "With the white background, every national flag had at least one of them!",
+    "image_prompt": "stadium crowd"
+   }
+  ]
+ },
+ {
+  "category": "Riddles",
+  "hook": "Riddles: 90% get #3 wrong",
+  "questions": [
+   {
+    "question": "What has keys but can't open locks?",
+    "options": [
+     "A map",
+     "A piano",
+     "A door"
+    ],
+    "answer_index": 1,
+    "reveal": "A piano!",
+    "image_prompt": "piano keys"
+   },
+   {
+    "question": "How many months have 28 days?",
+    "options": [
+     "1",
+     "All 12",
+     "2"
+    ],
+    "answer_index": 1,
+    "reveal": "All 12! Every month has at least 28 days.",
+    "image_prompt": "calendar"
+   },
+   {
+    "question": "A plane crashes on a border. Where are the survivors buried?",
+    "options": [
+     "Nowhere",
+     "In the first country",
+     "In the second country"
+    ],
+    "answer_index": 0,
+    "reveal": "Nowhere! You don't bury survivors.",
+    "image_prompt": "airplane sky"
+   },
+   {
+    "question": "What gets wetter the more it dries?",
+    "options": [
+     "A towel",
+     "A sponge",
+     "Soap"
+    ],
+    "answer_index": 0,
+    "reveal": "A towel!",
+    "image_prompt": "towels"
+   },
+   {
+    "question": "If you share it, it's gone. What is it?",
+    "options": [
+     "Food",
+     "Money",
+     "A secret"
+    ],
+    "answer_index": 2,
+    "reveal": "A secret!",
+    "image_prompt": "whisper"
+   }
+  ]
+ },
+ {
+  "category": "Riddles",
+  "hook": "Riddles only geniuses solve fast",
+  "questions": [
+   {
+    "question": "Once in a minute, twice in a moment, never in a thousand years?",
+    "options": [
+     "Time",
+     "The letter M",
+     "Luck"
+    ],
+    "answer_index": 1,
+    "reveal": "The letter M!",
+    "image_prompt": "clock"
+   },
+   {
+    "question": "Mary's father has 5 daughters: Nana, Nene, Nini, Nono... the fifth?",
+    "options": [
+     "Nunu",
+     "Nina",
+     "Mary"
+    ],
+    "answer_index": 2,
+    "reveal": "Mary!",
+    "image_prompt": "sisters"
+   },
+   {
+    "question": "The more you take, the more you leave behind?",
+    "options": [
+     "Footsteps",
+     "Photos",
+     "Breaths"
+    ],
+    "answer_index": 0,
+    "reveal": "Footsteps!",
+    "image_prompt": "footprints sand"
+   },
+   {
+    "question": "What travels the world while staying in a corner?",
+    "options": [
+     "A map",
+     "A stamp",
+     "A coin"
+    ],
+    "answer_index": 1,
+    "reveal": "A stamp!",
+    "image_prompt": "postage stamp letter"
+   },
+   {
+    "question": "What has a neck but no head?",
+    "options": [
+     "A pen",
+     "A snake",
+     "A bottle"
+    ],
+    "answer_index": 2,
+    "reveal": "A bottle!",
+    "image_prompt": "glass bottle"
+   }
+  ]
+ },
+ {
+  "category": "Languages",
+  "hook": "Language facts that sound fake",
+  "questions": [
+   {
+    "question": "Which language has the most speakers in total?",
+    "options": [
+     "Spanish",
+     "English",
+     "Mandarin Chinese"
+    ],
+    "answer_index": 1,
+    "reveal": "English, when you count second-language speakers!",
+    "image_prompt": "world map"
+   },
+   {
+    "question": "About how many languages are spoken today?",
+    "options": [
+     "About 70,000",
+     "About 700",
+     "About 7,000"
+    ],
+    "answer_index": 2,
+    "reveal": "About 7,000!",
+    "image_prompt": "books shelf"
+   },
+   {
+    "question": "Which alphabet has the most letters?",
+    "options": [
+     "Russian",
+     "Arabic",
+     "Khmer"
+    ],
+    "answer_index": 2,
+    "reveal": "Khmer, from Cambodia, with 74 letters!",
+    "image_prompt": "angkor temple"
+   },
+   {
+    "question": "Where does the word 'alphabet' come from?",
+    "options": [
+     "The first two Greek letters",
+     "A Roman king",
+     "A Latin word for book"
+    ],
+    "answer_index": 0,
+    "reveal": "Alpha and beta!",
+    "image_prompt": "ancient greek ruins"
+   },
+   {
+    "question": "What does 'Sahara' mean in Arabic?",
+    "options": [
+     "Desert",
+     "Sand",
+     "Sun"
+    ],
+    "answer_index": 0,
+    "reveal": "Desert! So the 'Sahara Desert' is the 'Desert Desert'.",
+    "image_prompt": "sahara dunes"
+   }
+  ]
+ },
+ {
+  "category": "Animals",
+  "hook": "Name these animals. 5/5?",
+  "questions": [
+   {
+    "question": "A baby owl is called...",
+    "options": [
+     "An owlet",
+     "A calf",
+     "A kit"
+    ],
+    "answer_index": 0,
+    "reveal": "An owlet!",
+    "image_prompt": "baby owl"
+   },
+   {
+    "question": "A group of crows is called a...",
+    "options": [
+     "Party",
+     "Murder",
+     "Gang"
+    ],
+    "answer_index": 1,
+    "reveal": "A murder of crows!",
+    "image_prompt": "crows flying"
+   },
+   {
+    "question": "A group of owls is called a...",
+    "options": [
+     "Team",
+     "Council",
+     "Parliament"
+    ],
+    "answer_index": 2,
+    "reveal": "A parliament of owls!",
+    "image_prompt": "owls branch"
+   },
+   {
+    "question": "A male bee is called a...",
+    "options": [
+     "King",
+     "Drone",
+     "Worker"
+    ],
+    "answer_index": 1,
+    "reveal": "A drone!",
+    "image_prompt": "beehive"
+   },
+   {
+    "question": "A baby goat is called a...",
+    "options": [
+     "Kid",
+     "Calf",
+     "Pup"
+    ],
+    "answer_index": 0,
+    "reveal": "A kid!",
+    "image_prompt": "baby goat"
+   }
+  ]
+ },
+ {
+  "category": "Music",
+  "hook": "Music facts: 5/5 = legend",
+  "questions": [
+   {
+    "question": "Was 'Happy Birthday' ever under copyright?",
+    "options": [
+     "Never",
+     "Still is",
+     "Yes, until 2016"
+    ],
+    "answer_index": 2,
+    "reveal": "Yes! A US court case ended it, and it's been public domain since 2016.",
+    "image_prompt": "birthday cake"
+   },
+   {
+    "question": "How many strings does a concert harp have?",
+    "options": [
+     "About 100",
+     "About 47",
+     "About 12"
+    ],
+    "answer_index": 1,
+    "reveal": "About 47!",
+    "image_prompt": "harp"
+   },
+   {
+    "question": "Beethoven kept composing after he became...",
+    "options": [
+     "Deaf",
+     "Blind",
+     "Mute"
+    ],
+    "answer_index": 0,
+    "reveal": "Deaf! He wrote his 9th Symphony while unable to hear.",
+    "image_prompt": "piano concert"
+   },
+   {
+    "question": "About how old was Mozart when he wrote his first pieces?",
+    "options": [
+     "About 25",
+     "About 15",
+     "About 5"
+    ],
+    "answer_index": 2,
+    "reveal": "About 5 years old!",
+    "image_prompt": "old piano"
+   },
+   {
+    "question": "What is the best-selling album of all time?",
+    "options": [
+     "Abbey Road",
+     "Thriller",
+     "Back in Black"
+    ],
+    "answer_index": 1,
+    "reveal": "Thriller, by Michael Jackson!",
+    "image_prompt": "vinyl records"
+   }
+  ]
+ },
+ {
+  "category": "Science",
+  "hook": "Science you skipped in school",
+  "questions": [
+   {
+    "question": "Glass is actually...",
+    "options": [
+     "A solid",
+     "A gas",
+     "A very slow liquid"
+    ],
+    "answer_index": 0,
+    "reveal": "A solid! Old windows are thicker at the bottom because of how they were made.",
+    "image_prompt": "stained glass"
+   },
+   {
+    "question": "Which is heavier: 1 kg of feathers or 1 kg of iron?",
+    "options": [
+     "Iron",
+     "Feathers",
+     "Same"
+    ],
+    "answer_index": 2,
+    "reveal": "Same! Both weigh 1 kg.",
+    "image_prompt": "feathers"
+   },
+   {
+    "question": "Diamonds and pencil lead are both made of...",
+    "options": [
+     "Silicon",
+     "Carbon",
+     "Iron"
+    ],
+    "answer_index": 1,
+    "reveal": "Carbon!",
+    "image_prompt": "diamond"
+   },
+   {
+    "question": "Which gas makes up most of the air?",
+    "options": [
+     "Oxygen",
+     "Nitrogen",
+     "Carbon dioxide"
+    ],
+    "answer_index": 1,
+    "reveal": "Nitrogen, about 78%!",
+    "image_prompt": "blue sky clouds"
+   },
+   {
+    "question": "Why does ice float?",
+    "options": [
+     "Ice is warmer",
+     "Ice has air bubbles",
+     "Water expands when it freezes"
+    ],
+    "answer_index": 2,
+    "reveal": "Water expands about 9% when it freezes, so ice is lighter!",
+    "image_prompt": "ice cubes"
+   }
+  ]
+ },
+ {
+  "category": "Cities",
+  "hook": "Cities quiz: most fail #2",
+  "questions": [
+   {
+    "question": "Which city is on two continents?",
+    "options": [
+     "Moscow",
+     "Istanbul",
+     "Cairo"
+    ],
+    "answer_index": 1,
+    "reveal": "Istanbul, across Europe and Asia!",
+    "image_prompt": "istanbul bosphorus"
+   },
+   {
+    "question": "Which is the highest seat of government in the world?",
+    "options": [
+     "La Paz",
+     "Nairobi",
+     "Kathmandu"
+    ],
+    "answer_index": 0,
+    "reveal": "La Paz, Bolivia, at about 3,600 m!",
+    "image_prompt": "mountain city"
+   },
+   {
+    "question": "Venice is built on...",
+    "options": [
+     "Wooden poles",
+     "Rocks",
+     "Floating platforms"
+    ],
+    "answer_index": 0,
+    "reveal": "Millions of wooden poles driven into the mud!",
+    "image_prompt": "venice canal"
+   },
+   {
+    "question": "Which city was once called New Amsterdam?",
+    "options": [
+     "Boston",
+     "Sydney",
+     "New York"
+    ],
+    "answer_index": 2,
+    "reveal": "New York!",
+    "image_prompt": "new york skyline"
+   },
+   {
+    "question": "About how tall is the Burj Khalifa?",
+    "options": [
+     "About 400 m",
+     "About 1,500 m",
+     "About 830 m"
+    ],
+    "answer_index": 2,
+    "reveal": "About 828 m, the tallest building in the world!",
+    "image_prompt": "dubai skyline"
+   }
+  ]
+ },
+ {
+  "category": "Myths",
+  "hook": "Myths your parents told you",
+  "questions": [
+   {
+    "question": "Does shaving make hair grow back thicker?",
+    "options": [
+     "Only on legs",
+     "Yes",
+     "No"
+    ],
+    "answer_index": 2,
+    "reveal": "No! It only feels coarser because the tip is cut bluntly.",
+    "image_prompt": "razor"
+   },
+   {
+    "question": "Do we lose most body heat through our head?",
+    "options": [
+     "Yes",
+     "Only in winter",
+     "No"
+    ],
+    "answer_index": 2,
+    "reveal": "No! The head loses about as much heat as any other uncovered part.",
+    "image_prompt": "winter hat snow"
+   },
+   {
+    "question": "Does swallowed gum stay inside you for 7 years?",
+    "options": [
+     "No",
+     "Forever",
+     "Yes"
+    ],
+    "answer_index": 0,
+    "reveal": "No! It passes through like other food.",
+    "image_prompt": "chewing gum"
+   },
+   {
+    "question": "Are bats blind?",
+    "options": [
+     "Only baby bats",
+     "No",
+     "Yes"
+    ],
+    "answer_index": 1,
+    "reveal": "No! Bats can see, and many also use echolocation.",
+    "image_prompt": "bat flying"
+   },
+   {
+    "question": "Does reading in dim light permanently damage your eyes?",
+    "options": [
+     "Yes",
+     "No",
+     "Only for kids"
+    ],
+    "answer_index": 1,
+    "reveal": "No! It can tire your eyes, but it doesn't cause lasting damage.",
+    "image_prompt": "reading book lamp"
+   }
+  ]
+ },
+ {
+  "category": "Countries",
+  "hook": "Guess the country from its nickname",
+  "questions": [
+   {
+    "question": "Land of the Rising Sun?",
+    "options": [
+     "Japan",
+     "China",
+     "Korea"
+    ],
+    "answer_index": 0,
+    "reveal": "Japan!",
+    "image_prompt": "mount fuji"
+   },
+   {
+    "question": "Land of a Thousand Lakes?",
+    "options": [
+     "Finland",
+     "Sweden",
+     "Canada"
+    ],
+    "answer_index": 0,
+    "reveal": "Finland!",
+    "image_prompt": "finland lake forest"
+   },
+   {
+    "question": "The Emerald Isle?",
+    "options": [
+     "Iceland",
+     "Scotland",
+     "Ireland"
+    ],
+    "answer_index": 2,
+    "reveal": "Ireland!",
+    "image_prompt": "green hills ireland"
+   },
+   {
+    "question": "Land of Fire and Ice?",
+    "options": [
+     "Norway",
+     "Iceland",
+     "Chile"
+    ],
+    "answer_index": 1,
+    "reveal": "Iceland!",
+    "image_prompt": "iceland volcano"
+   },
+   {
+    "question": "The Pearl of Africa?",
+    "options": [
+     "Morocco",
+     "Kenya",
+     "Uganda"
+    ],
+    "answer_index": 2,
+    "reveal": "Uganda!",
+    "image_prompt": "african lake"
+   }
+  ]
+ },
+ {
+  "category": "Insects",
+  "hook": "Bugs are smarter than you think",
+  "questions": [
+   {
+    "question": "How many eyes does a honey bee have?",
+    "options": [
+     "Two",
+     "Five",
+     "Eight"
+    ],
+    "answer_index": 1,
+    "reveal": "Five! Two big eyes and three small ones on top.",
+    "image_prompt": "bee closeup"
+   },
+   {
+    "question": "Butterflies taste with their...",
+    "options": [
+     "Eyes",
+     "Wings",
+     "Feet"
+    ],
+    "answer_index": 2,
+    "reveal": "Feet!",
+    "image_prompt": "butterfly flower"
+   },
+   {
+    "question": "Which mosquitoes bite people?",
+    "options": [
+     "Both",
+     "Males",
+     "Females"
+    ],
+    "answer_index": 2,
+    "reveal": "Only females! They need blood to make eggs.",
+    "image_prompt": "mosquito"
+   },
+   {
+    "question": "Which insect is one of the fastest fliers?",
+    "options": [
+     "Dragonfly",
+     "Housefly",
+     "Ladybug"
+    ],
+    "answer_index": 0,
+    "reveal": "The dragonfly, up to about 50 km/h!",
+    "image_prompt": "dragonfly"
+   },
+   {
+    "question": "Fireflies glow because of...",
+    "options": [
+     "Electricity",
+     "A chemical reaction",
+     "Stored sunlight"
+    ],
+    "answer_index": 1,
+    "reveal": "A chemical reaction in their bodies!",
+    "image_prompt": "fireflies night"
+   }
+  ]
+ },
+ {
+  "category": "Space",
+  "hook": "Space quiz: the hard one",
+  "questions": [
+   {
+    "question": "Which planet would float in water?",
+    "options": [
+     "Saturn",
+     "Jupiter",
+     "Neptune"
+    ],
+    "answer_index": 0,
+    "reveal": "Saturn! It's less dense than water.",
+    "image_prompt": "saturn rings"
+   },
+   {
+    "question": "How long did Apollo astronauts take to reach the Moon?",
+    "options": [
+     "About 3 hours",
+     "About 3 weeks",
+     "About 3 days"
+    ],
+    "answer_index": 2,
+    "reveal": "About 3 days!",
+    "image_prompt": "rocket launch night"
+   },
+   {
+    "question": "A light-year measures...",
+    "options": [
+     "Speed",
+     "Distance",
+     "Time"
+    ],
+    "answer_index": 1,
+    "reveal": "Distance! How far light travels in one year.",
+    "image_prompt": "galaxy stars"
+   },
+   {
+    "question": "How many stars are in the Milky Way?",
+    "options": [
+     "About 10,000",
+     "About a million",
+     "Hundreds of billions"
+    ],
+    "answer_index": 2,
+    "reveal": "Hundreds of billions!",
+    "image_prompt": "milky way night"
+   },
+   {
+    "question": "Where is Olympus Mons, the tallest volcano we know?",
+    "options": [
+     "Mars",
+     "Venus",
+     "The Moon"
+    ],
+    "answer_index": 0,
+    "reveal": "Mars! It's about 2.5 times taller than Everest.",
+    "image_prompt": "volcano"
+   }
+  ]
+ },
+ {
+  "category": "Food",
+  "hook": "Food origins: only foodies pass",
+  "questions": [
+   {
+    "question": "Sushi started as a way to...",
+    "options": [
+     "Make dessert",
+     "Preserve fish in rice",
+     "Eat raw fish fast"
+    ],
+    "answer_index": 1,
+    "reveal": "Preserve fish in fermented rice!",
+    "image_prompt": "sushi"
+   },
+   {
+    "question": "Where do tomatoes originally come from?",
+    "options": [
+     "India",
+     "Italy",
+     "The Americas"
+    ],
+    "answer_index": 2,
+    "reveal": "The Americas! Italy only got them in the 1500s.",
+    "image_prompt": "tomatoes"
+   },
+   {
+    "question": "Where was coffee first discovered?",
+    "options": [
+     "Brazil",
+     "Ethiopia",
+     "Colombia"
+    ],
+    "answer_index": 1,
+    "reveal": "Ethiopia! Legend says a goat herder noticed his energetic goats.",
+    "image_prompt": "coffee beans"
+   },
+   {
+    "question": "'Hummus' means what in Arabic?",
+    "options": [
+     "Chickpeas",
+     "Bread",
+     "Paste"
+    ],
+    "answer_index": 0,
+    "reveal": "Chickpeas!",
+    "image_prompt": "hummus bowl"
+   },
+   {
+    "question": "Moroccan mint tea is traditionally made with...",
+    "options": [
+     "Green tea and mint",
+     "Coffee and mint",
+     "Black tea"
+    ],
+    "answer_index": 0,
+    "reveal": "Green tea and fresh mint!",
+    "image_prompt": "mint tea glass"
+   }
+  ]
+ },
+ {
+  "category": "Math",
+  "hook": "Math tricks that feel like magic",
+  "questions": [
+   {
+    "question": "What is 111,111,111 x 111,111,111?",
+    "options": [
+     "12345678987654321",
+     "123456789",
+     "1111111111"
+    ],
+    "answer_index": 0,
+    "reveal": "12345678987654321, a perfect palindrome!",
+    "image_prompt": "numbers"
+   },
+   {
+    "question": "Where was zero developed as a number?",
+    "options": [
+     "India",
+     "Greece",
+     "Egypt"
+    ],
+    "answer_index": 0,
+    "reveal": "India! Indian mathematicians used zero as a number.",
+    "image_prompt": "ancient manuscript"
+   },
+   {
+    "question": "Fold paper 42 times. In theory, how thick is it?",
+    "options": [
+     "As tall as a house",
+     "Past the Moon",
+     "As tall as a mountain"
+    ],
+    "answer_index": 1,
+    "reveal": "About 440,000 km, past the Moon!",
+    "image_prompt": "paper"
+   },
+   {
+    "question": "With 23 people in a room, the chance two share a birthday is...",
+    "options": [
+     "About 1%",
+     "About 6%",
+     "About 50%"
+    ],
+    "answer_index": 2,
+    "reveal": "About 50%! It's called the birthday paradox.",
+    "image_prompt": "birthday party"
+   },
+   {
+    "question": "What is 1 + 2 + 3 + ... + 100?",
+    "options": [
+     "10,000",
+     "5,050",
+     "5,000"
+    ],
+    "answer_index": 1,
+    "reveal": "5,050! Pair 1 with 100, 2 with 99... 50 pairs of 101.",
+    "image_prompt": "chalkboard"
+   }
+  ]
+ },
+ {
+  "category": "Animals",
+  "hook": "Weird but true: animal edition",
+  "questions": [
+   {
+    "question": "Koalas can sleep up to...",
+    "options": [
+     "About 8 hours a day",
+     "About 20 hours a day",
+     "About 2 hours a day"
+    ],
+    "answer_index": 1,
+    "reveal": "About 20 hours a day!",
+    "image_prompt": "koala tree"
+   },
+   {
+    "question": "Where is a shrimp's heart?",
+    "options": [
+     "In its tail",
+     "In its head",
+     "In its legs"
+    ],
+    "answer_index": 1,
+    "reveal": "In its head!",
+    "image_prompt": "shrimp"
+   },
+   {
+    "question": "How many stomach compartments does a cow have?",
+    "options": [
+     "Two",
+     "One",
+     "Four"
+    ],
+    "answer_index": 2,
+    "reveal": "Four!",
+    "image_prompt": "cows field"
+   },
+   {
+    "question": "Snakes smell with their...",
+    "options": [
+     "Skin",
+     "Noses only",
+     "Tongues"
+    ],
+    "answer_index": 2,
+    "reveal": "Tongues! They flick them to catch scent particles.",
+    "image_prompt": "snake"
+   },
+   {
+    "question": "Flamingos are pink because of...",
+    "options": [
+     "Their food",
+     "Their genes",
+     "The sun"
+    ],
+    "answer_index": 0,
+    "reveal": "Their food! Pigments in shrimp and algae.",
+    "image_prompt": "flamingos lake"
+   }
+  ]
+ },
+ {
+  "category": "Hard",
+  "hook": "The final boss quiz. Good luck.",
+  "questions": [
+   {
+    "question": "Which letter is in no US state name?",
+    "options": [
+     "Q",
+     "Z",
+     "X"
+    ],
+    "answer_index": 0,
+    "reveal": "Q!",
+    "image_prompt": "usa map"
+   },
+   {
+    "question": "Which country's flag is not a rectangle?",
+    "options": [
+     "Bhutan",
+     "Switzerland",
+     "Nepal"
+    ],
+    "answer_index": 2,
+    "reveal": "Nepal! Its flag is two stacked triangles.",
+    "image_prompt": "himalaya mountains"
+   },
+   {
+    "question": "How many hearts does an earthworm have?",
+    "options": [
+     "One",
+     "Five pairs",
+     "Three"
+    ],
+    "answer_index": 1,
+    "reveal": "Five pairs of heart-like arches!",
+    "image_prompt": "earthworm soil"
+   },
+   {
+    "question": "How much can the Eiffel Tower grow in summer?",
+    "options": [
+     "About 1 mm",
+     "About 15 cm",
+     "About 1 m"
+    ],
+    "answer_index": 1,
+    "reveal": "About 15 cm! Metal expands in the heat.",
+    "image_prompt": "eiffel tower"
+   },
+   {
+    "question": "Which country drinks the most coffee per person?",
+    "options": [
+     "Brazil",
+     "Italy",
+     "Finland"
+    ],
+    "answer_index": 2,
+    "reveal": "Finland!",
+    "image_prompt": "coffee cup"
+   }
+  ]
+ },
+ {
+  "category": "Food",
+  "hook": "Guess the country from the food",
+  "questions": [
+   {
+    "question": "Paella is a famous dish from...?",
+    "options": [
+     "Italy",
+     "Spain",
+     "Portugal"
+    ],
+    "answer_index": 1,
+    "reveal": "Spain! Saffron gives it its golden color.",
+    "image_prompt": "a big pan of yellow rice with seafood"
+   },
+   {
+    "question": "Kimchi comes from...?",
+    "options": [
+     "Korea",
+     "Japan",
+     "Thailand"
+    ],
+    "answer_index": 0,
+    "reveal": "Korea! Spicy fermented cabbage.",
+    "image_prompt": "a jar of red fermented cabbage"
+   },
+   {
+    "question": "Couscous is a traditional dish from...?",
+    "options": [
+     "South America",
+     "North Africa",
+     "Scandinavia"
+    ],
+    "answer_index": 1,
+    "reveal": "North Africa! A Friday tradition in many Moroccan homes.",
+    "image_prompt": "a steaming plate of couscous with vegetables"
+   },
+   {
+    "question": "Pad Thai comes from...?",
+    "options": [
+     "Vietnam",
+     "Laos",
+     "Thailand"
+    ],
+    "answer_index": 2,
+    "reveal": "Thailand! Stir-fried rice noodles with tamarind.",
+    "image_prompt": "a plate of stir-fried noodles"
+   },
+   {
+    "question": "Poutine, fries with cheese curds and gravy, comes from...?",
+    "options": [
+     "USA",
+     "Canada",
+     "Ireland"
+    ],
+    "answer_index": 1,
+    "reveal": "Canada! It was born in Quebec.",
+    "image_prompt": "fries covered in gravy and cheese"
+   }
+  ]
+ },
+ {
+  "category": "Human body",
+  "hook": "90% fail this body quiz",
+  "questions": [
+   {
+    "question": "Which organ pumps blood around your body?",
+    "options": [
+     "Heart",
+     "Lungs",
+     "Liver"
+    ],
+    "answer_index": 0,
+    "reveal": "The heart! It never takes a day off.",
+    "image_prompt": "a cartoon doctor smiling"
+   },
+   {
+    "question": "How many teeth does an adult usually have?",
+    "options": [
+     "28",
+     "32",
+     "36"
+    ],
+    "answer_index": 1,
+    "reveal": "32, including the four wisdom teeth!",
+    "image_prompt": "a bright cartoon dentist office"
+   },
+   {
+    "question": "Where is your femur?",
+    "options": [
+     "Arm",
+     "Skull",
+     "Thigh"
+    ],
+    "answer_index": 2,
+    "reveal": "In your thigh! It is your longest bone.",
+    "image_prompt": "a cartoon runner jumping"
+   },
+   {
+    "question": "Roughly how many times does your heart beat a day?",
+    "options": [
+     "10,000",
+     "100,000",
+     "1 million"
+    ],
+    "answer_index": 1,
+    "reveal": "About 100,000 times!",
+    "image_prompt": "a cartoon heart next to a stopwatch"
+   },
+   {
+    "question": "Which part of the eye gives it its color?",
+    "options": [
+     "Iris",
+     "Pupil",
+     "Retina"
+    ],
+    "answer_index": 0,
+    "reveal": "The iris! Every iris pattern is unique.",
+    "image_prompt": "close-up of colorful cartoon eyes"
+   }
+  ]
+ },
+ {
+  "category": "Inventions",
+  "hook": "What came first? 5/5 challenge",
+  "questions": [
+   {
+    "question": "Which came first?",
+    "options": [
+     "Bicycle",
+     "Car",
+     "Same year"
+    ],
+    "answer_index": 0,
+    "reveal": "The bicycle! An early version appeared in 1817.",
+    "image_prompt": "a vintage bicycle on a cobblestone street"
+   },
+   {
+    "question": "Which country invented the compass?",
+    "options": [
+     "Greece",
+     "China",
+     "Egypt"
+    ],
+    "answer_index": 1,
+    "reveal": "China! Early compasses used magnetized iron.",
+    "image_prompt": "an old sailing ship on a stormy sea"
+   },
+   {
+    "question": "Sticky notes were made possible by...?",
+    "options": [
+     "A paper error",
+     "A tape accident",
+     "A weak glue"
+    ],
+    "answer_index": 2,
+    "reveal": "A weak glue that seemed like a failure!",
+    "image_prompt": "a busy office desk"
+   },
+   {
+    "question": "What was the first computer mouse's case made of?",
+    "options": [
+     "Metal",
+     "Wood",
+     "Plastic"
+    ],
+    "answer_index": 1,
+    "reveal": "Wood! It was a wooden block with wheels.",
+    "image_prompt": "a retro computer on a desk"
+   },
+   {
+    "question": "The wheel was first used in...?",
+    "options": [
+     "Mesopotamia",
+     "Ancient Rome",
+     "Medieval Europe"
+    ],
+    "answer_index": 0,
+    "reveal": "Mesopotamia! Over 5,000 years ago.",
+    "image_prompt": "an ancient city with clay buildings"
+   }
+  ]
+ },
+ {
+  "category": "Ocean",
+  "hook": "Deep sea quiz: only 4% pass",
+  "questions": [
+   {
+    "question": "What is the deepest known point in the ocean?",
+    "options": [
+     "Bermuda Triangle",
+     "Mariana Trench",
+     "Dead Sea"
+    ],
+    "answer_index": 1,
+    "reveal": "The Mariana Trench! Nearly 11 km deep.",
+    "image_prompt": "a dark deep ocean with glowing creatures"
+   },
+   {
+    "question": "Why is the sea salty?",
+    "options": [
+     "Mostly minerals from rocks",
+     "Fish",
+     "Rain clouds"
+    ],
+    "answer_index": 0,
+    "reveal": "Rivers carry minerals from rocks into the sea!",
+    "image_prompt": "waves crashing on rocks"
+   },
+   {
+    "question": "How do dolphins sleep?",
+    "options": [
+     "Upside down",
+     "They never sleep",
+     "Half brain at a time"
+    ],
+    "answer_index": 2,
+    "reveal": "One half of the brain rests at a time!",
+    "image_prompt": "playful dolphins jumping out of the sea"
+   },
+   {
+    "question": "What is a group of fish called?",
+    "options": [
+     "A herd",
+     "A school",
+     "A flock"
+    ],
+    "answer_index": 1,
+    "reveal": "A school! Some contain thousands of fish.",
+    "image_prompt": "a colorful coral reef"
+   },
+   {
+    "question": "Which sea creature has blue blood?",
+    "options": [
+     "Octopus",
+     "Shark",
+     "Tuna"
+    ],
+    "answer_index": 0,
+    "reveal": "The octopus! Its blood uses copper instead of iron.",
+    "image_prompt": "an underwater cave"
+   }
+  ]
+ },
+ {
+  "category": "Food",
+  "hook": "Food facts that sound fake",
+  "questions": [
+   {
+    "question": "Chocolate is made from which bean?",
+    "options": [
+     "Coffee",
+     "Cacao",
+     "Vanilla"
+    ],
+    "answer_index": 1,
+    "reveal": "Cacao! Its beans grow in pods on trees.",
+    "image_prompt": "melting chocolate on a wooden board"
+   },
+   {
+    "question": "Ketchup was once sold as...?",
+    "options": [
+     "Paint",
+     "Medicine",
+     "Perfume"
+    ],
+    "answer_index": 1,
+    "reveal": "Medicine! In the 1830s it was sold as a remedy.",
+    "image_prompt": "an old-fashioned pharmacy shelf"
+   },
+   {
+    "question": "Which fruit has its seeds on the outside?",
+    "options": [
+     "Kiwi",
+     "Banana",
+     "Strawberry"
+    ],
+    "answer_index": 2,
+    "reveal": "The strawberry! About 200 seeds each.",
+    "image_prompt": "a bowl of colorful fruit"
+   },
+   {
+    "question": "How long can honey last if sealed?",
+    "options": [
+     "Thousands of years",
+     "A week",
+     "A year"
+    ],
+    "answer_index": 0,
+    "reveal": "Thousands of years! Edible honey was found in ancient tombs.",
+    "image_prompt": "a golden jar with honey dripping"
+   },
+   {
+    "question": "What is tofu made from?",
+    "options": [
+     "Rice",
+     "Soybeans",
+     "Wheat"
+    ],
+    "answer_index": 1,
+    "reveal": "Soybeans! The milk is curdled, like cheese.",
+    "image_prompt": "white cubes on a plate with chopsticks"
+   }
+  ]
+ },
+ {
+  "category": "Geography",
+  "hook": "Geography: most fail #5",
+  "questions": [
+   {
+    "question": "What is the longest river in Africa?",
+    "options": [
+     "Nile",
+     "Congo",
+     "Niger"
+    ],
+    "answer_index": 0,
+    "reveal": "The Nile! About 6,650 km long.",
+    "image_prompt": "a river winding through the desert"
+   },
+   {
+    "question": "Which continent has the most countries?",
+    "options": [
+     "Asia",
+     "Africa",
+     "Europe"
+    ],
+    "answer_index": 1,
+    "reveal": "Africa! It has 54 countries.",
+    "image_prompt": "a colorful african savanna"
+   },
+   {
+    "question": "Mount Everest sits on the border of Nepal and...?",
+    "options": [
+     "India",
+     "China",
+     "Bhutan"
+    ],
+    "answer_index": 1,
+    "reveal": "China! On the Tibet side.",
+    "image_prompt": "a snowy mountain peak above the clouds"
+   },
+   {
+    "question": "Which country is shaped like a boot?",
+    "options": [
+     "Italy",
+     "Greece",
+     "Spain"
+    ],
+    "answer_index": 0,
+    "reveal": "Italy! Kicking the island of Sicily.",
+    "image_prompt": "a mediterranean coastal village"
+   },
+   {
+    "question": "What is the smallest country in the world?",
+    "options": [
+     "Monaco",
+     "Malta",
+     "Vatican City"
+    ],
+    "answer_index": 2,
+    "reveal": "Vatican City! About 0.44 square kilometers.",
+    "image_prompt": "a tiny city with domes and gardens"
+   }
+  ]
+ },
+ {
+  "category": "Science",
+  "hook": "School science: still remember?",
+  "questions": [
+   {
+    "question": "Which gas do plants take in from the air?",
+    "options": [
+     "Oxygen",
+     "Carbon dioxide",
+     "Helium"
+    ],
+    "answer_index": 1,
+    "reveal": "Carbon dioxide! They breathe out oxygen.",
+    "image_prompt": "green leaves glowing in sunlight"
+   },
+   {
+    "question": "What is H2O?",
+    "options": [
+     "Water",
+     "Salt",
+     "Hydrogen"
+    ],
+    "answer_index": 0,
+    "reveal": "Water! Two hydrogen atoms, one oxygen.",
+    "image_prompt": "sparkling water droplets"
+   },
+   {
+    "question": "At sea level, water boils at...?",
+    "options": [
+     "90 C",
+     "100 C",
+     "120 C"
+    ],
+    "answer_index": 1,
+    "reveal": "100 degrees Celsius!",
+    "image_prompt": "a steaming kettle in a kitchen"
+   },
+   {
+    "question": "What is the hardest natural material?",
+    "options": [
+     "Gold",
+     "Iron",
+     "Diamond"
+    ],
+    "answer_index": 2,
+    "reveal": "Diamond! Only a diamond can scratch a diamond.",
+    "image_prompt": "a cave with glowing rocks"
+   },
+   {
+    "question": "Which force keeps us on the ground?",
+    "options": [
+     "Gravity",
+     "Magnetism",
+     "Friction"
+    ],
+    "answer_index": 0,
+    "reveal": "Gravity! It also keeps the Moon in orbit.",
+    "image_prompt": "an apple falling from a tree"
+   }
+  ]
+ },
+ {
+  "category": "History",
+  "hook": "Ancient history: only 3% get 5/5",
+  "questions": [
+   {
+    "question": "Who built the pyramids of Giza?",
+    "options": [
+     "Romans",
+     "Ancient Egyptians",
+     "Greeks"
+    ],
+    "answer_index": 1,
+    "reveal": "Ancient Egyptians! Over 4,500 years ago.",
+    "image_prompt": "a desert at sunset with a camel caravan"
+   },
+   {
+    "question": "Where did the ancient Olympic Games begin?",
+    "options": [
+     "Greece",
+     "Rome",
+     "Egypt"
+    ],
+    "answer_index": 0,
+    "reveal": "Greece! In Olympia, in 776 BC.",
+    "image_prompt": "an ancient stadium with runners"
+   },
+   {
+    "question": "What writing system did ancient Egyptians use?",
+    "options": [
+     "Runes",
+     "Cuneiform",
+     "Hieroglyphs"
+    ],
+    "answer_index": 2,
+    "reveal": "Hieroglyphs! Picture symbols carved in stone.",
+    "image_prompt": "an old stone wall with carvings"
+   },
+   {
+    "question": "Which empire built Machu Picchu?",
+    "options": [
+     "Inca",
+     "Aztec",
+     "Maya"
+    ],
+    "answer_index": 0,
+    "reveal": "The Inca! High in the Andes mountains.",
+    "image_prompt": "mountain ruins in the clouds"
+   },
+   {
+    "question": "Cleopatra lived closer in time to...?",
+    "options": [
+     "The Great Pyramid",
+     "The Moon landing",
+     "Both equally"
+    ],
+    "answer_index": 1,
+    "reveal": "The Moon landing! The Great Pyramid was already ancient in her time.",
+    "image_prompt": "an ancient palace by the Nile river"
+   }
+  ]
+ },
+ {
+  "category": "Music",
+  "hook": "Music quiz: 5/5 = genius",
+  "questions": [
+   {
+    "question": "How many keys does a standard piano have?",
+    "options": [
+     "76",
+     "88",
+     "100"
+    ],
+    "answer_index": 1,
+    "reveal": "88! 52 white and 36 black.",
+    "image_prompt": "a grand piano on a stage"
+   },
+   {
+    "question": "How many strings does a standard guitar have?",
+    "options": [
+     "Six",
+     "Four",
+     "Eight"
+    ],
+    "answer_index": 0,
+    "reveal": "Six!",
+    "image_prompt": "an acoustic guitar by a campfire"
+   },
+   {
+    "question": "Which instrument family is the trumpet in?",
+    "options": [
+     "Woodwind",
+     "Percussion",
+     "Brass"
+    ],
+    "answer_index": 2,
+    "reveal": "Brass! Played by buzzing the lips.",
+    "image_prompt": "a marching band in a parade"
+   },
+   {
+    "question": "The oud is a string instrument popular in...?",
+    "options": [
+     "Middle East and North Africa",
+     "Scandinavia",
+     "Japan"
+    ],
+    "answer_index": 0,
+    "reveal": "The Middle East and North Africa! An ancestor of the lute.",
+    "image_prompt": "a musician playing in a moroccan courtyard"
+   },
+   {
+    "question": "Violin strings were traditionally made of...?",
+    "options": [
+     "Silk",
+     "Gut",
+     "Wool"
+    ],
+    "answer_index": 1,
+    "reveal": "Sheep gut! Some players still prefer it.",
+    "image_prompt": "a violin on a velvet chair"
+   }
+  ]
+ },
+ {
+  "category": "Brands",
+  "hook": "Brand origins: did you know?",
+  "questions": [
+   {
+    "question": "LEGO comes from which country?",
+    "options": [
+     "Denmark",
+     "Germany",
+     "Sweden"
+    ],
+    "answer_index": 0,
+    "reveal": "Denmark! Leg godt means play well.",
+    "image_prompt": "colorful plastic building bricks"
+   },
+   {
+    "question": "Google's name comes from...?",
+    "options": [
+     "A cartoon",
+     "A googol",
+     "A founder's dog"
+    ],
+    "answer_index": 1,
+    "reveal": "A googol: a 1 followed by 100 zeros!",
+    "image_prompt": "giant numbers floating in space"
+   },
+   {
+    "question": "Before phones, Nokia started as a...?",
+    "options": [
+     "Car factory",
+     "Toy maker",
+     "Paper mill"
+    ],
+    "answer_index": 2,
+    "reveal": "A paper mill! Founded in 1865.",
+    "image_prompt": "an old mill by a river"
+   },
+   {
+    "question": "Coca-Cola was first sold in...?",
+    "options": [
+     "Pharmacies",
+     "Cinemas",
+     "Schools"
+    ],
+    "answer_index": 0,
+    "reveal": "Pharmacies! At a soda fountain in 1886.",
+    "image_prompt": "a vintage soda fountain counter"
+   },
+   {
+    "question": "Amazon started by selling...?",
+    "options": [
+     "Toys",
+     "Books",
+     "Shoes"
+    ],
+    "answer_index": 1,
+    "reveal": "Books! Before it sold almost everything.",
+    "image_prompt": "cardboard boxes on a conveyor belt"
+   }
+  ]
+ },
+ {
+  "category": "Myths",
+  "hook": "Myth or fact? Most get 3/5",
+  "questions": [
+   {
+    "question": "Do camels store water in their humps?",
+    "options": [
+     "Yes",
+     "No, it's fat",
+     "It's air"
+    ],
+    "answer_index": 1,
+    "reveal": "No! The hump stores fat for energy.",
+    "image_prompt": "a camel in the desert"
+   },
+   {
+    "question": "Do ostriches bury their heads in the sand?",
+    "options": [
+     "No, it's a myth",
+     "Yes, when scared",
+     "Only at night"
+    ],
+    "answer_index": 0,
+    "reveal": "Myth! They lower their heads to turn their eggs.",
+    "image_prompt": "big birds on the savanna"
+   },
+   {
+    "question": "Does sugar make kids hyper?",
+    "options": [
+     "Yes, always",
+     "Only candy",
+     "Studies say no"
+    ],
+    "answer_index": 2,
+    "reveal": "Studies say no! It is mostly expectation.",
+    "image_prompt": "a colorful birthday party"
+   },
+   {
+    "question": "Do people swallow spiders in their sleep?",
+    "options": [
+     "8 a year",
+     "Very unlikely",
+     "Every night"
+    ],
+    "answer_index": 1,
+    "reveal": "Very unlikely! Sleeping people are too noisy and shaky for spiders.",
+    "image_prompt": "a cozy bedroom at night"
+   },
+   {
+    "question": "Does cracking your knuckles cause arthritis?",
+    "options": [
+     "No good evidence",
+     "Yes",
+     "Only when older"
+    ],
+    "answer_index": 0,
+    "reveal": "No good evidence! The pop is just gas bubbles.",
+    "image_prompt": "hands resting on a desk"
+   }
+  ]
+ },
+ {
+  "category": "Nature",
+  "hook": "Nature quiz: are you smarter than a botanist?",
+  "questions": [
+   {
+    "question": "What do bees make?",
+    "options": [
+     "Honey",
+     "Milk",
+     "Silk"
+    ],
+    "answer_index": 0,
+    "reveal": "Honey! From flower nectar.",
+    "image_prompt": "a flower meadow on a sunny day"
+   },
+   {
+    "question": "Which plant has the largest single flower?",
+    "options": [
+     "Sunflower",
+     "Rafflesia",
+     "Lotus"
+    ],
+    "answer_index": 1,
+    "reveal": "Rafflesia! Up to about 1 meter wide, and it smells awful.",
+    "image_prompt": "a tropical rainforest floor"
+   },
+   {
+    "question": "How can you tell a tree's age?",
+    "options": [
+     "Counting leaves",
+     "Measuring height",
+     "Counting rings"
+    ],
+    "answer_index": 2,
+    "reveal": "Counting the rings in its trunk!",
+    "image_prompt": "an ancient forest with giant trees"
+   },
+   {
+    "question": "What gives leaves their green color?",
+    "options": [
+     "Iron",
+     "Chlorophyll",
+     "Water"
+    ],
+    "answer_index": 1,
+    "reveal": "Chlorophyll! It captures sunlight for energy.",
+    "image_prompt": "autumn and summer leaves side by side"
+   },
+   {
+    "question": "Bamboo is actually a type of...?",
+    "options": [
+     "Grass",
+     "Tree",
+     "Cactus"
+    ],
+    "answer_index": 0,
+    "reveal": "Grass! The fastest growing plant on Earth.",
+    "image_prompt": "a tall green forest"
+   }
+  ]
+ },
+ {
+  "category": "Math",
+  "hook": "Brain teaser: only 1% get #5",
+  "questions": [
+   {
+    "question": "How many minutes are in 2 hours?",
+    "options": [
+     "100",
+     "120",
+     "140"
+    ],
+    "answer_index": 1,
+    "reveal": "120 minutes!",
+    "image_prompt": "a colorful clock on a wall"
+   },
+   {
+    "question": "How many zeros are in one million?",
+    "options": [
+     "6",
+     "5",
+     "7"
+    ],
+    "answer_index": 0,
+    "reveal": "Six! 1,000,000.",
+    "image_prompt": "a stack of gold coins"
+   },
+   {
+    "question": "What is half of 3/4?",
+    "options": [
+     "3/8",
+     "1/2",
+     "3/2"
+    ],
+    "answer_index": 0,
+    "reveal": "3/8!",
+    "image_prompt": "a pizza cut into slices"
+   },
+   {
+    "question": "What is the only even prime number?",
+    "options": [
+     "4",
+     "2",
+     "0"
+    ],
+    "answer_index": 1,
+    "reveal": "2! Every other even number divides by 2.",
+    "image_prompt": "glowing numbers floating in space"
+   },
+   {
+    "question": "A bat and a ball cost $1.10. The bat costs $1 more. The ball costs?",
+    "options": [
+     "10 cents",
+     "1 cent",
+     "5 cents"
+    ],
+    "answer_index": 2,
+    "reveal": "5 cents! Then the bat is $1.05.",
+    "image_prompt": "a baseball bat and ball on grass"
+   }
+  ]
+ },
+ {
   "category": "Space",
   "hook": "Only 3% get 5/5",
   "questions": [
@@ -972,860 +3656,6 @@
     "answer_index": 1,
     "reveal": "Longer! Venus spins so slowly its day outlasts its year.",
     "image_prompt": "a glowing yellow planet with thick clouds"
-   }
-  ]
- },
- {
-  "category": "Animals",
-  "hook": "Can you beat 4/5?",
-  "questions": [
-   {
-    "question": "Which bird can fly backwards?",
-    "options": [
-     "Hummingbird",
-     "Eagle",
-     "Parrot"
-    ],
-    "answer_index": 0,
-    "reveal": "The hummingbird! The only bird that truly can.",
-    "image_prompt": "colorful birds in a jungle"
-   },
-   {
-    "question": "What do giant pandas mostly eat?",
-    "options": [
-     "Fish",
-     "Bamboo",
-     "Fruit"
-    ],
-    "answer_index": 1,
-    "reveal": "Bamboo! They eat for up to 12 hours a day.",
-    "image_prompt": "misty green mountains"
-   },
-   {
-    "question": "Which animal has fingerprints almost like ours?",
-    "options": [
-     "Dog",
-     "Cat",
-     "Koala"
-    ],
-    "answer_index": 2,
-    "reveal": "Koalas! Their prints look remarkably like human ones.",
-    "image_prompt": "a magnifying glass over a fingerprint"
-   },
-   {
-    "question": "What is a baby kangaroo called?",
-    "options": [
-     "Cub",
-     "Joey",
-     "Kit"
-    ],
-    "answer_index": 1,
-    "reveal": "A joey! It grows up in its mother's pouch.",
-    "image_prompt": "australian outback at sunrise"
-   },
-   {
-    "question": "What is the fastest land animal?",
-    "options": [
-     "Cheetah",
-     "Lion",
-     "Horse"
-    ],
-    "answer_index": 0,
-    "reveal": "The cheetah! Over 100 km/h in short bursts.",
-    "image_prompt": "an african savanna at sunset"
-   }
-  ]
- },
- {
-  "category": "Food",
-  "hook": "Guess the country from the food",
-  "questions": [
-   {
-    "question": "Paella is a famous dish from...?",
-    "options": [
-     "Italy",
-     "Spain",
-     "Portugal"
-    ],
-    "answer_index": 1,
-    "reveal": "Spain! Saffron gives it its golden color.",
-    "image_prompt": "a big pan of yellow rice with seafood"
-   },
-   {
-    "question": "Kimchi comes from...?",
-    "options": [
-     "Korea",
-     "Japan",
-     "Thailand"
-    ],
-    "answer_index": 0,
-    "reveal": "Korea! Spicy fermented cabbage.",
-    "image_prompt": "a jar of red fermented cabbage"
-   },
-   {
-    "question": "Couscous is a traditional dish from...?",
-    "options": [
-     "South America",
-     "North Africa",
-     "Scandinavia"
-    ],
-    "answer_index": 1,
-    "reveal": "North Africa! A Friday tradition in many Moroccan homes.",
-    "image_prompt": "a steaming plate of couscous with vegetables"
-   },
-   {
-    "question": "Pad Thai comes from...?",
-    "options": [
-     "Vietnam",
-     "Laos",
-     "Thailand"
-    ],
-    "answer_index": 2,
-    "reveal": "Thailand! Stir-fried rice noodles with tamarind.",
-    "image_prompt": "a plate of stir-fried noodles"
-   },
-   {
-    "question": "Poutine, fries with cheese curds and gravy, comes from...?",
-    "options": [
-     "USA",
-     "Canada",
-     "Ireland"
-    ],
-    "answer_index": 1,
-    "reveal": "Canada! It was born in Quebec.",
-    "image_prompt": "fries covered in gravy and cheese"
-   }
-  ]
- },
- {
-  "category": "Human body",
-  "hook": "90% fail this body quiz",
-  "questions": [
-   {
-    "question": "Which organ pumps blood around your body?",
-    "options": [
-     "Heart",
-     "Lungs",
-     "Liver"
-    ],
-    "answer_index": 0,
-    "reveal": "The heart! It never takes a day off.",
-    "image_prompt": "a cartoon doctor smiling"
-   },
-   {
-    "question": "How many teeth does an adult usually have?",
-    "options": [
-     "28",
-     "32",
-     "36"
-    ],
-    "answer_index": 1,
-    "reveal": "32, including the four wisdom teeth!",
-    "image_prompt": "a bright cartoon dentist office"
-   },
-   {
-    "question": "Where is your femur?",
-    "options": [
-     "Arm",
-     "Skull",
-     "Thigh"
-    ],
-    "answer_index": 2,
-    "reveal": "In your thigh! It is your longest bone.",
-    "image_prompt": "a cartoon runner jumping"
-   },
-   {
-    "question": "Roughly how many times does your heart beat a day?",
-    "options": [
-     "10,000",
-     "100,000",
-     "1 million"
-    ],
-    "answer_index": 1,
-    "reveal": "About 100,000 times!",
-    "image_prompt": "a cartoon heart next to a stopwatch"
-   },
-   {
-    "question": "Which part of the eye gives it its color?",
-    "options": [
-     "Iris",
-     "Pupil",
-     "Retina"
-    ],
-    "answer_index": 0,
-    "reveal": "The iris! Every iris pattern is unique.",
-    "image_prompt": "close-up of colorful cartoon eyes"
-   }
-  ]
- },
- {
-  "category": "Inventions",
-  "hook": "What came first? 5/5 challenge",
-  "questions": [
-   {
-    "question": "Which came first?",
-    "options": [
-     "Bicycle",
-     "Car",
-     "Same year"
-    ],
-    "answer_index": 0,
-    "reveal": "The bicycle! An early version appeared in 1817.",
-    "image_prompt": "a vintage bicycle on a cobblestone street"
-   },
-   {
-    "question": "Which country invented the compass?",
-    "options": [
-     "Greece",
-     "China",
-     "Egypt"
-    ],
-    "answer_index": 1,
-    "reveal": "China! Early compasses used magnetized iron.",
-    "image_prompt": "an old sailing ship on a stormy sea"
-   },
-   {
-    "question": "Sticky notes were made possible by...?",
-    "options": [
-     "A paper error",
-     "A tape accident",
-     "A weak glue"
-    ],
-    "answer_index": 2,
-    "reveal": "A weak glue that seemed like a failure!",
-    "image_prompt": "a busy office desk"
-   },
-   {
-    "question": "What was the first computer mouse's case made of?",
-    "options": [
-     "Metal",
-     "Wood",
-     "Plastic"
-    ],
-    "answer_index": 1,
-    "reveal": "Wood! It was a wooden block with wheels.",
-    "image_prompt": "a retro computer on a desk"
-   },
-   {
-    "question": "The wheel was first used in...?",
-    "options": [
-     "Mesopotamia",
-     "Ancient Rome",
-     "Medieval Europe"
-    ],
-    "answer_index": 0,
-    "reveal": "Mesopotamia! Over 5,000 years ago.",
-    "image_prompt": "an ancient city with clay buildings"
-   }
-  ]
- },
- {
-  "category": "Ocean",
-  "hook": "Deep sea quiz: only 4% pass",
-  "questions": [
-   {
-    "question": "What is the deepest known point in the ocean?",
-    "options": [
-     "Bermuda Triangle",
-     "Mariana Trench",
-     "Dead Sea"
-    ],
-    "answer_index": 1,
-    "reveal": "The Mariana Trench! Nearly 11 km deep.",
-    "image_prompt": "a dark deep ocean with glowing creatures"
-   },
-   {
-    "question": "Why is the sea salty?",
-    "options": [
-     "Mostly minerals from rocks",
-     "Fish",
-     "Rain clouds"
-    ],
-    "answer_index": 0,
-    "reveal": "Rivers carry minerals from rocks into the sea!",
-    "image_prompt": "waves crashing on rocks"
-   },
-   {
-    "question": "How do dolphins sleep?",
-    "options": [
-     "Upside down",
-     "They never sleep",
-     "Half brain at a time"
-    ],
-    "answer_index": 2,
-    "reveal": "One half of the brain rests at a time!",
-    "image_prompt": "playful dolphins jumping out of the sea"
-   },
-   {
-    "question": "What is a group of fish called?",
-    "options": [
-     "A herd",
-     "A school",
-     "A flock"
-    ],
-    "answer_index": 1,
-    "reveal": "A school! Some contain thousands of fish.",
-    "image_prompt": "a colorful coral reef"
-   },
-   {
-    "question": "Which sea creature has blue blood?",
-    "options": [
-     "Octopus",
-     "Shark",
-     "Tuna"
-    ],
-    "answer_index": 0,
-    "reveal": "The octopus! Its blood uses copper instead of iron.",
-    "image_prompt": "an underwater cave"
-   }
-  ]
- },
- {
-  "category": "Food",
-  "hook": "Food facts that sound fake",
-  "questions": [
-   {
-    "question": "Chocolate is made from which bean?",
-    "options": [
-     "Coffee",
-     "Cacao",
-     "Vanilla"
-    ],
-    "answer_index": 1,
-    "reveal": "Cacao! Its beans grow in pods on trees.",
-    "image_prompt": "melting chocolate on a wooden board"
-   },
-   {
-    "question": "Ketchup was once sold as...?",
-    "options": [
-     "Paint",
-     "Medicine",
-     "Perfume"
-    ],
-    "answer_index": 1,
-    "reveal": "Medicine! In the 1830s it was sold as a remedy.",
-    "image_prompt": "an old-fashioned pharmacy shelf"
-   },
-   {
-    "question": "Which fruit has its seeds on the outside?",
-    "options": [
-     "Kiwi",
-     "Banana",
-     "Strawberry"
-    ],
-    "answer_index": 2,
-    "reveal": "The strawberry! About 200 seeds each.",
-    "image_prompt": "a bowl of colorful fruit"
-   },
-   {
-    "question": "How long can honey last if sealed?",
-    "options": [
-     "Thousands of years",
-     "A week",
-     "A year"
-    ],
-    "answer_index": 0,
-    "reveal": "Thousands of years! Edible honey was found in ancient tombs.",
-    "image_prompt": "a golden jar with honey dripping"
-   },
-   {
-    "question": "What is tofu made from?",
-    "options": [
-     "Rice",
-     "Soybeans",
-     "Wheat"
-    ],
-    "answer_index": 1,
-    "reveal": "Soybeans! The milk is curdled, like cheese.",
-    "image_prompt": "white cubes on a plate with chopsticks"
-   }
-  ]
- },
- {
-  "category": "Geography",
-  "hook": "Geography: most fail #5",
-  "questions": [
-   {
-    "question": "What is the longest river in Africa?",
-    "options": [
-     "Nile",
-     "Congo",
-     "Niger"
-    ],
-    "answer_index": 0,
-    "reveal": "The Nile! About 6,650 km long.",
-    "image_prompt": "a river winding through the desert"
-   },
-   {
-    "question": "Which continent has the most countries?",
-    "options": [
-     "Asia",
-     "Africa",
-     "Europe"
-    ],
-    "answer_index": 1,
-    "reveal": "Africa! It has 54 countries.",
-    "image_prompt": "a colorful african savanna"
-   },
-   {
-    "question": "Mount Everest sits on the border of Nepal and...?",
-    "options": [
-     "India",
-     "China",
-     "Bhutan"
-    ],
-    "answer_index": 1,
-    "reveal": "China! On the Tibet side.",
-    "image_prompt": "a snowy mountain peak above the clouds"
-   },
-   {
-    "question": "Which country is shaped like a boot?",
-    "options": [
-     "Italy",
-     "Greece",
-     "Spain"
-    ],
-    "answer_index": 0,
-    "reveal": "Italy! Kicking the island of Sicily.",
-    "image_prompt": "a mediterranean coastal village"
-   },
-   {
-    "question": "What is the smallest country in the world?",
-    "options": [
-     "Monaco",
-     "Malta",
-     "Vatican City"
-    ],
-    "answer_index": 2,
-    "reveal": "Vatican City! About 0.44 square kilometers.",
-    "image_prompt": "a tiny city with domes and gardens"
-   }
-  ]
- },
- {
-  "category": "Science",
-  "hook": "School science: still remember?",
-  "questions": [
-   {
-    "question": "Which gas do plants take in from the air?",
-    "options": [
-     "Oxygen",
-     "Carbon dioxide",
-     "Helium"
-    ],
-    "answer_index": 1,
-    "reveal": "Carbon dioxide! They breathe out oxygen.",
-    "image_prompt": "green leaves glowing in sunlight"
-   },
-   {
-    "question": "What is H2O?",
-    "options": [
-     "Water",
-     "Salt",
-     "Hydrogen"
-    ],
-    "answer_index": 0,
-    "reveal": "Water! Two hydrogen atoms, one oxygen.",
-    "image_prompt": "sparkling water droplets"
-   },
-   {
-    "question": "At sea level, water boils at...?",
-    "options": [
-     "90 C",
-     "100 C",
-     "120 C"
-    ],
-    "answer_index": 1,
-    "reveal": "100 degrees Celsius!",
-    "image_prompt": "a steaming kettle in a kitchen"
-   },
-   {
-    "question": "What is the hardest natural material?",
-    "options": [
-     "Gold",
-     "Iron",
-     "Diamond"
-    ],
-    "answer_index": 2,
-    "reveal": "Diamond! Only a diamond can scratch a diamond.",
-    "image_prompt": "a cave with glowing rocks"
-   },
-   {
-    "question": "Which force keeps us on the ground?",
-    "options": [
-     "Gravity",
-     "Magnetism",
-     "Friction"
-    ],
-    "answer_index": 0,
-    "reveal": "Gravity! It also keeps the Moon in orbit.",
-    "image_prompt": "an apple falling from a tree"
-   }
-  ]
- },
- {
-  "category": "History",
-  "hook": "Ancient history: only 3% get 5/5",
-  "questions": [
-   {
-    "question": "Who built the pyramids of Giza?",
-    "options": [
-     "Romans",
-     "Ancient Egyptians",
-     "Greeks"
-    ],
-    "answer_index": 1,
-    "reveal": "Ancient Egyptians! Over 4,500 years ago.",
-    "image_prompt": "a desert at sunset with a camel caravan"
-   },
-   {
-    "question": "Where did the ancient Olympic Games begin?",
-    "options": [
-     "Greece",
-     "Rome",
-     "Egypt"
-    ],
-    "answer_index": 0,
-    "reveal": "Greece! In Olympia, in 776 BC.",
-    "image_prompt": "an ancient stadium with runners"
-   },
-   {
-    "question": "What writing system did ancient Egyptians use?",
-    "options": [
-     "Runes",
-     "Cuneiform",
-     "Hieroglyphs"
-    ],
-    "answer_index": 2,
-    "reveal": "Hieroglyphs! Picture symbols carved in stone.",
-    "image_prompt": "an old stone wall with carvings"
-   },
-   {
-    "question": "Which empire built Machu Picchu?",
-    "options": [
-     "Inca",
-     "Aztec",
-     "Maya"
-    ],
-    "answer_index": 0,
-    "reveal": "The Inca! High in the Andes mountains.",
-    "image_prompt": "mountain ruins in the clouds"
-   },
-   {
-    "question": "Cleopatra lived closer in time to...?",
-    "options": [
-     "The Great Pyramid",
-     "The Moon landing",
-     "Both equally"
-    ],
-    "answer_index": 1,
-    "reveal": "The Moon landing! The Great Pyramid was already ancient in her time.",
-    "image_prompt": "an ancient palace by the Nile river"
-   }
-  ]
- },
- {
-  "category": "Music",
-  "hook": "Music quiz: 5/5 = genius",
-  "questions": [
-   {
-    "question": "How many keys does a standard piano have?",
-    "options": [
-     "76",
-     "88",
-     "100"
-    ],
-    "answer_index": 1,
-    "reveal": "88! 52 white and 36 black.",
-    "image_prompt": "a grand piano on a stage"
-   },
-   {
-    "question": "How many strings does a standard guitar have?",
-    "options": [
-     "Six",
-     "Four",
-     "Eight"
-    ],
-    "answer_index": 0,
-    "reveal": "Six!",
-    "image_prompt": "an acoustic guitar by a campfire"
-   },
-   {
-    "question": "Which instrument family is the trumpet in?",
-    "options": [
-     "Woodwind",
-     "Percussion",
-     "Brass"
-    ],
-    "answer_index": 2,
-    "reveal": "Brass! Played by buzzing the lips.",
-    "image_prompt": "a marching band in a parade"
-   },
-   {
-    "question": "The oud is a string instrument popular in...?",
-    "options": [
-     "Middle East and North Africa",
-     "Scandinavia",
-     "Japan"
-    ],
-    "answer_index": 0,
-    "reveal": "The Middle East and North Africa! An ancestor of the lute.",
-    "image_prompt": "a musician playing in a moroccan courtyard"
-   },
-   {
-    "question": "Violin strings were traditionally made of...?",
-    "options": [
-     "Silk",
-     "Gut",
-     "Wool"
-    ],
-    "answer_index": 1,
-    "reveal": "Sheep gut! Some players still prefer it.",
-    "image_prompt": "a violin on a velvet chair"
-   }
-  ]
- },
- {
-  "category": "Brands",
-  "hook": "Brand origins: did you know?",
-  "questions": [
-   {
-    "question": "LEGO comes from which country?",
-    "options": [
-     "Denmark",
-     "Germany",
-     "Sweden"
-    ],
-    "answer_index": 0,
-    "reveal": "Denmark! Leg godt means play well.",
-    "image_prompt": "colorful plastic building bricks"
-   },
-   {
-    "question": "Google's name comes from...?",
-    "options": [
-     "A cartoon",
-     "A googol",
-     "A founder's dog"
-    ],
-    "answer_index": 1,
-    "reveal": "A googol: a 1 followed by 100 zeros!",
-    "image_prompt": "giant numbers floating in space"
-   },
-   {
-    "question": "Before phones, Nokia started as a...?",
-    "options": [
-     "Car factory",
-     "Toy maker",
-     "Paper mill"
-    ],
-    "answer_index": 2,
-    "reveal": "A paper mill! Founded in 1865.",
-    "image_prompt": "an old mill by a river"
-   },
-   {
-    "question": "Coca-Cola was first sold in...?",
-    "options": [
-     "Pharmacies",
-     "Cinemas",
-     "Schools"
-    ],
-    "answer_index": 0,
-    "reveal": "Pharmacies! At a soda fountain in 1886.",
-    "image_prompt": "a vintage soda fountain counter"
-   },
-   {
-    "question": "Amazon started by selling...?",
-    "options": [
-     "Toys",
-     "Books",
-     "Shoes"
-    ],
-    "answer_index": 1,
-    "reveal": "Books! Before it sold almost everything.",
-    "image_prompt": "cardboard boxes on a conveyor belt"
-   }
-  ]
- },
- {
-  "category": "Myths",
-  "hook": "Myth or fact? Most get 3/5",
-  "questions": [
-   {
-    "question": "Do camels store water in their humps?",
-    "options": [
-     "Yes",
-     "No, it's fat",
-     "It's air"
-    ],
-    "answer_index": 1,
-    "reveal": "No! The hump stores fat for energy.",
-    "image_prompt": "a camel in the desert"
-   },
-   {
-    "question": "Do ostriches bury their heads in the sand?",
-    "options": [
-     "No, it's a myth",
-     "Yes, when scared",
-     "Only at night"
-    ],
-    "answer_index": 0,
-    "reveal": "Myth! They lower their heads to turn their eggs.",
-    "image_prompt": "big birds on the savanna"
-   },
-   {
-    "question": "Does sugar make kids hyper?",
-    "options": [
-     "Yes, always",
-     "Only candy",
-     "Studies say no"
-    ],
-    "answer_index": 2,
-    "reveal": "Studies say no! It is mostly expectation.",
-    "image_prompt": "a colorful birthday party"
-   },
-   {
-    "question": "Do people swallow spiders in their sleep?",
-    "options": [
-     "8 a year",
-     "Very unlikely",
-     "Every night"
-    ],
-    "answer_index": 1,
-    "reveal": "Very unlikely! Sleeping people are too noisy and shaky for spiders.",
-    "image_prompt": "a cozy bedroom at night"
-   },
-   {
-    "question": "Does cracking your knuckles cause arthritis?",
-    "options": [
-     "No good evidence",
-     "Yes",
-     "Only when older"
-    ],
-    "answer_index": 0,
-    "reveal": "No good evidence! The pop is just gas bubbles.",
-    "image_prompt": "hands resting on a desk"
-   }
-  ]
- },
- {
-  "category": "Nature",
-  "hook": "Nature quiz: are you smarter than a botanist?",
-  "questions": [
-   {
-    "question": "What do bees make?",
-    "options": [
-     "Honey",
-     "Milk",
-     "Silk"
-    ],
-    "answer_index": 0,
-    "reveal": "Honey! From flower nectar.",
-    "image_prompt": "a flower meadow on a sunny day"
-   },
-   {
-    "question": "Which plant has the largest single flower?",
-    "options": [
-     "Sunflower",
-     "Rafflesia",
-     "Lotus"
-    ],
-    "answer_index": 1,
-    "reveal": "Rafflesia! Up to about 1 meter wide, and it smells awful.",
-    "image_prompt": "a tropical rainforest floor"
-   },
-   {
-    "question": "How can you tell a tree's age?",
-    "options": [
-     "Counting leaves",
-     "Measuring height",
-     "Counting rings"
-    ],
-    "answer_index": 2,
-    "reveal": "Counting the rings in its trunk!",
-    "image_prompt": "an ancient forest with giant trees"
-   },
-   {
-    "question": "What gives leaves their green color?",
-    "options": [
-     "Iron",
-     "Chlorophyll",
-     "Water"
-    ],
-    "answer_index": 1,
-    "reveal": "Chlorophyll! It captures sunlight for energy.",
-    "image_prompt": "autumn and summer leaves side by side"
-   },
-   {
-    "question": "Bamboo is actually a type of...?",
-    "options": [
-     "Grass",
-     "Tree",
-     "Cactus"
-    ],
-    "answer_index": 0,
-    "reveal": "Grass! The fastest growing plant on Earth.",
-    "image_prompt": "a tall green forest"
-   }
-  ]
- },
- {
-  "category": "Math",
-  "hook": "Brain teaser: only 1% get #5",
-  "questions": [
-   {
-    "question": "How many minutes are in 2 hours?",
-    "options": [
-     "100",
-     "120",
-     "140"
-    ],
-    "answer_index": 1,
-    "reveal": "120 minutes!",
-    "image_prompt": "a colorful clock on a wall"
-   },
-   {
-    "question": "How many zeros are in one million?",
-    "options": [
-     "6",
-     "5",
-     "7"
-    ],
-    "answer_index": 0,
-    "reveal": "Six! 1,000,000.",
-    "image_prompt": "a stack of gold coins"
-   },
-   {
-    "question": "What is half of 3/4?",
-    "options": [
-     "3/8",
-     "1/2",
-     "3/2"
-    ],
-    "answer_index": 0,
-    "reveal": "3/8!",
-    "image_prompt": "a pizza cut into slices"
-   },
-   {
-    "question": "What is the only even prime number?",
-    "options": [
-     "4",
-     "2",
-     "0"
-    ],
-    "answer_index": 1,
-    "reveal": "2! Every other even number divides by 2.",
-    "image_prompt": "glowing numbers floating in space"
-   },
-   {
-    "question": "A bat and a ball cost $1.10. The bat costs $1 more. The ball costs?",
-    "options": [
-     "10 cents",
-     "1 cent",
-     "5 cents"
-    ],
-    "answer_index": 2,
-    "reveal": "5 cents! Then the bat is $1.05.",
-    "image_prompt": "a baseball bat and ball on grass"
    }
   ]
  }

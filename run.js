@@ -9,7 +9,7 @@ const { renderQuiz } = require('./render');
 
 const QUIZZES = require('./quizzes.json');
 const START = Date.UTC(2026, 11, 26); // Dec 26 2026 = first day of the rotation
-const START_INDEX = 15;               // two posts a day: Dec 26 evening = quiz 16 (0-based), then +1 per post
+const START_INDEX = -1;               // two posts a day: Dec 26 evening = quizzes.json[0], then +1 per post
 const MIDDAY_HOUR_UTC = 15;           // runs before 15:00 UTC are the midday post, later ones the evening post
 const RELEASE_TAG = 'videos';
 const KEEP_VIDEOS = 14;

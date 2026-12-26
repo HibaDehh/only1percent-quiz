@@ -9,7 +9,8 @@ const { renderQuiz } = require('./render');
 
 const QUIZZES = require('./quizzes.json');
 const START = Date.UTC(2026, 11, 26); // Dec 26 2026 = first day of the rotation
-const START_INDEX = 16;               // quiz posted on START (0-based); 0-15 already posted (15 = test post)
+const START_INDEX = 15;               // two posts a day: Dec 26 evening = quiz 16 (0-based), then +1 per post
+const MIDDAY_HOUR_UTC = 15;           // runs before 15:00 UTC are the midday post, later ones the evening post
 const RELEASE_TAG = 'videos';
 const KEEP_VIDEOS = 14;
 
@@ -21,7 +22,9 @@ const gh = args => execFileSync('gh', args, { encoding: 'utf8', stdio: ['ignore'
 function todaysIndex() {
   if (process.env.QUIZ_INDEX) return Number(process.env.QUIZ_INDEX) % QUIZZES.length;
   const days = Math.floor((Date.now() - START) / 86400000);
-  return (((START_INDEX + days) % QUIZZES.length) + QUIZZES.length) % QUIZZES.length;
+  const slot = new Date().getUTCHours() < MIDDAY_HOUR_UTC ? 0 : 1;
+  const n = START_INDEX + days * 2 + slot;
+  return ((n % QUIZZES.length) + QUIZZES.length) % QUIZZES.length;
 }
 
 function publish(file, name) {
@@ -60,7 +63,7 @@ async function postToTikTok(videoUrl, caption) {
 (async () => {
   const idx = todaysIndex();
   const quiz = QUIZZES[idx];
-  const date = new Date().toISOString().slice(0, 10);
+  const date = new Date().toISOString().slice(0, 13).replace('T', '-'); // e.g. 2026-12-27-12
   const name = `quiz-${date}-${String(idx + 1).padStart(2, '0')}.mp4`;
   const out = path.resolve('out', name);
   fs.mkdirSync('out', { recursive: true });

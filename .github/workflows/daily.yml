@@ -2,6 +2,7 @@ name: Daily TikTok quiz
 
 on:
   schedule:
+    - cron: '0 12 * * *'   # every day 12:00 UTC (13:00 Casablanca)
     - cron: '0 18 * * *'   # every day 18:00 UTC (19:00 Casablanca)
   workflow_dispatch:
     inputs:

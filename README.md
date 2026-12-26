@@ -15,3 +15,7 @@ Settings → Secrets and variables → Actions → New repository secret:
 Actions → Daily TikTok quiz → Run workflow (tick "dry run" to render without posting).
 
 Add quizzes by appending to `quizzes.json` (same format).
+
+## Optional: real photo backgrounds
+Create a free key at https://www.pexels.com/api/ and add it as the secret `PEXELS_API_KEY`.
+Without it, videos use colourful gradient backgrounds.

@@ -57,8 +57,33 @@ const fallbackBg = i => { const [a, b] = PALETTES[i % PALETTES.length];
   return page(`<div class='abs' style='inset:0;background:linear-gradient(160deg,${a},${b})'></div>` +
     [...Array(14)].map((_, k) => `<div class='abs' style='left:${(k * 137) % 1000}px;top:${(k * 263) % 1850}px;width:${120 + (k * 53) % 220}px;height:${120 + (k * 53) % 220}px;border-radius:50%;background:rgba(255,255,255,${0.06 + (k % 4) * 0.03})'></div>`).join('')); };
 
+// Real photo from Pexels (free API, commercial use allowed). Used when PEXELS_API_KEY is set.
+const STOP = new Set(['a', 'an', 'the', 'with', 'of', 'on', 'in', 'at', 'by', 'and', 'over', 'into', 'its', 'cartoon', 'cute', 'friendly', 'colorful', 'bright', 'glowing']);
+async function fetchPexels(prompt, seed, file) {
+  const key = process.env.PEXELS_API_KEY;
+  if (!key) return false;
+  const words = prompt.split(',')[0].toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/\s+/).filter(w => w && !STOP.has(w));
+  for (const query of [words.slice(0, 4).join(' '), words.slice(0, 2).join(' ')]) {
+    try {
+      const r = await fetch(`https://api.pexels.com/v1/search?query=${encodeURIComponent(query)}&orientation=portrait&per_page=10`, { headers: { Authorization: key } });
+      if (!r.ok) throw new Error('pexels ' + r.status);
+      const photos = (await r.json()).photos || [];
+      if (!photos.length) continue;
+      const p = photos[seed % photos.length];
+      const img = await fetch(`${p.src.original}?auto=compress&cs=tinysrgb&fit=crop&w=${W}&h=${H}`);
+      if (!img.ok) throw new Error('pexels image ' + img.status);
+      fs.writeFileSync(file, Buffer.from(await img.arrayBuffer()));
+      console.log(`photo for "${query}": pexels #${p.id}`);
+      return true;
+    } catch (e) { console.warn('pexels failed:', e.message); }
+  }
+  return false;
+}
+
 async function fetchImage(prompt, seed, file) {
   if (IMAGES === 'none') return false;
+  if (await fetchPexels(prompt, seed, file)) return true;
+  if (process.env.PEXELS_API_KEY || IMAGES !== 'pollinations-legacy') return false; // Pollinations now asks for payment
   const url = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=${W}&height=${H}&nologo=true&seed=${seed}`;
   for (let attempt = 0; attempt < 2; attempt++) {
     try {

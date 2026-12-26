@@ -1,0 +1,58 @@
+name: Daily TikTok quiz
+
+on:
+  schedule:
+    - cron: '0 18 * * *'   # every day 18:00 UTC (19:00 Casablanca)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Render and upload only, do not post to TikTok'
+        type: boolean
+        default: false
+      quiz_index:
+        description: 'Force a quiz number 0-29 (leave empty for the daily rotation)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write   # needed to upload the video to the "videos" release
+
+concurrency:
+  group: daily-quiz
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-montserrat fonts-dejavu-core
+
+      - name: Install voice (Piper)
+        run: |
+          pip install --quiet piper-tts==1.9.2
+          mkdir -p voices
+          python3 -m piper.download_voices en_US-lessac-medium --download-dir voices
+
+      - name: Install renderer
+        run: npm install --no-audit --no-fund
+
+      - name: Render and post
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+          PIPER_VOICE: ${{ github.workspace }}/voices/en_US-lessac-medium.onnx
+          GH_TOKEN: ${{ github.token }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_ACCOUNT_ID: ${{ secrets.ZERNIO_ACCOUNT_ID }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          QUIZ_INDEX: ${{ inputs.quiz_index }}
+        run: node run.js

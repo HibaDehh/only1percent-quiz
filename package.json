@@ -1,0 +1,8 @@
+{
+  "name": "tiktok-quiz-autopilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily 'Only 1% Get This' quiz video, rendered for free on GitHub Actions and posted to TikTok via Zernio",
+  "scripts": { "start": "node run.js" },
+  "dependencies": { "puppeteer-core": "^23.0.0" }
+}

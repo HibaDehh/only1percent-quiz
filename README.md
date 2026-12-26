@@ -17,5 +17,5 @@ Actions → Daily TikTok quiz → Run workflow (tick "dry run" to render without
 Add quizzes by appending to `quizzes.json` (same format).
 
 ## Optional: real photo backgrounds
-Create a free key at https://www.pexels.com/api/ and add it as the secret `PEXELS_API_KEY`.
+Create a free key at https://pixabay.com/api/docs/ and add it as the secret `PIXABAY_API_KEY` (or a Pexels key as `PEXELS_API_KEY`).
 Without it, videos use colourful gradient backgrounds.

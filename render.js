@@ -80,10 +80,33 @@ async function fetchPexels(prompt, seed, file) {
   return false;
 }
 
+// Real photo from Pixabay (free API, commercial use allowed). Used when PIXABAY_API_KEY is set.
+async function fetchPixabay(prompt, seed, file) {
+  const key = process.env.PIXABAY_API_KEY;
+  if (!key) return false;
+  const words = prompt.split(',')[0].toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/\s+/).filter(w => w && !STOP.has(w));
+  for (const query of [words.slice(0, 4).join(' '), words.slice(0, 2).join(' ')]) {
+    try {
+      const r = await fetch(`https://pixabay.com/api/?key=${encodeURIComponent(key)}&q=${encodeURIComponent(query)}&image_type=photo&orientation=vertical&safesearch=true&per_page=10`);
+      if (!r.ok) throw new Error('pixabay ' + r.status);
+      const hits = (await r.json()).hits || [];
+      if (!hits.length) continue;
+      const h = hits[seed % hits.length];
+      const img = await fetch(h.largeImageURL);
+      if (!img.ok) throw new Error('pixabay image ' + img.status);
+      fs.writeFileSync(file, Buffer.from(await img.arrayBuffer()));
+      console.log(`photo for "${query}": pixabay #${h.id}`);
+      return true;
+    } catch (e) { console.warn('pixabay failed:', e.message); }
+  }
+  return false;
+}
+
 async function fetchImage(prompt, seed, file) {
   if (IMAGES === 'none') return false;
+  if (await fetchPixabay(prompt, seed, file)) return true;
   if (await fetchPexels(prompt, seed, file)) return true;
-  if (process.env.PEXELS_API_KEY || IMAGES !== 'pollinations-legacy') return false; // Pollinations now asks for payment
+  if (process.env.PIXABAY_API_KEY || process.env.PEXELS_API_KEY || IMAGES !== 'pollinations-legacy') return false; // Pollinations now asks for payment
   const url = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=${W}&height=${H}&nologo=true&seed=${seed}`;
   for (let attempt = 0; attempt < 2; attempt++) {
     try {

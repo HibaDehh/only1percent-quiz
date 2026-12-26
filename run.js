@@ -8,8 +8,8 @@ const { execFileSync } = require('child_process');
 const { renderQuiz } = require('./render');
 
 const QUIZZES = require('./quizzes.json');
-const START = Date.UTC(2026, 11, 27); // Dec 27 2026 = first day of the rotation
-const START_INDEX = 16;               // quiz posted on START (0-based); 0-15 were already posted
+const START = Date.UTC(2026, 11, 26); // Dec 26 2026 = first day of the rotation
+const START_INDEX = 16;               // quiz posted on START (0-based); 0-15 already posted (15 = test post)
 const RELEASE_TAG = 'videos';
 const KEEP_VIDEOS = 14;
 

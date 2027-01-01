@@ -61,67 +61,6 @@
   ]
  },
  {
-  "category": "Facts",
-  "hook": "These facts sound fake. They're not.",
-  "questions": [
-   {
-    "question": "Which is older?",
-    "options": [
-     "The Aztec Empire",
-     "Oxford University",
-     "They started the same year"
-    ],
-    "answer_index": 1,
-    "reveal": "Oxford! Teaching began there around 1096. The Aztecs founded Tenochtitlan in 1325.",
-    "image_prompt": "old university library"
-   },
-   {
-    "question": "What appeared on Earth first?",
-    "options": [
-     "Trees",
-     "Sharks",
-     "Same time"
-    ],
-    "answer_index": 1,
-    "reveal": "Sharks! About 450 million years ago. Trees came around 385 million years ago.",
-    "image_prompt": "shark underwater"
-   },
-   {
-    "question": "When was Nintendo founded?",
-    "options": [
-     "1889",
-     "1977",
-     "1949"
-    ],
-    "answer_index": 0,
-    "reveal": "1889! It started by making playing cards.",
-    "image_prompt": "playing cards table"
-   },
-   {
-    "question": "Were woolly mammoths alive when the Great Pyramid was built?",
-    "options": [
-     "Only in Egypt",
-     "No",
-     "Yes"
-    ],
-    "answer_index": 2,
-    "reveal": "Yes! A small group survived on Wrangel Island until about 4,000 years ago.",
-    "image_prompt": "snowy tundra"
-   },
-   {
-    "question": "What can honey bees learn to recognize?",
-    "options": [
-     "Nothing at all",
-     "Only colors",
-     "Human faces"
-    ],
-    "answer_index": 2,
-    "reveal": "Human faces! Experiments show bees can learn to recognize faces.",
-    "image_prompt": "honey bee flower"
-   }
-  ]
- },
- {
   "category": "Human body",
   "hook": "Your body is doing WHAT?",
   "questions": [
@@ -179,67 +118,6 @@
     "answer_index": 2,
     "reveal": "Fingernails! They grow about twice as fast as toenails.",
     "image_prompt": "hands manicure"
-   }
-  ]
- },
- {
-  "category": "Animals",
-  "hook": "Animals with actual superpowers",
-  "questions": [
-   {
-    "question": "Which animal survived being exposed to outer space?",
-    "options": [
-     "Cockroach",
-     "Tardigrade",
-     "Ant"
-    ],
-    "answer_index": 1,
-    "reveal": "The tardigrade! These tiny water bears survived space exposure in 2007.",
-    "image_prompt": "microscope laboratory"
-   },
-   {
-    "question": "An ostrich's eye is bigger than its...",
-    "options": [
-     "Brain",
-     "Egg",
-     "Heart"
-    ],
-    "answer_index": 0,
-    "reveal": "Its brain!",
-    "image_prompt": "ostrich head"
-   },
-   {
-    "question": "Which mammal is pregnant the longest?",
-    "options": [
-     "Blue whale",
-     "Elephant",
-     "Giraffe"
-    ],
-    "answer_index": 1,
-    "reveal": "The elephant! Almost 22 months.",
-    "image_prompt": "baby elephant"
-   },
-   {
-    "question": "What can an axolotl regrow?",
-    "options": [
-     "Limbs and even parts of its brain",
-     "Only its tail",
-     "Nothing"
-    ],
-    "answer_index": 0,
-    "reveal": "Limbs, spinal cord, even parts of the heart and brain!",
-    "image_prompt": "axolotl"
-   },
-   {
-    "question": "What can crows remember for years?",
-    "options": [
-     "Only colors",
-     "Nothing after a day",
-     "Human faces"
-    ],
-    "answer_index": 2,
-    "reveal": "Human faces! Crows remember people who threatened them.",
-    "image_prompt": "black crow"
    }
   ]
  },
@@ -427,67 +305,6 @@
   ]
  },
  {
-  "category": "Food",
-  "hook": "Your food has been lying to you",
-  "questions": [
-   {
-    "question": "Peanuts are actually...",
-    "options": [
-     "Tree nuts",
-     "Fruits",
-     "Legumes"
-    ],
-    "answer_index": 2,
-    "reveal": "Legumes, like beans and peas!",
-    "image_prompt": "peanuts"
-   },
-   {
-    "question": "Botanically, bananas are...",
-    "options": [
-     "Vegetables",
-     "Berries",
-     "Not fruit at all"
-    ],
-    "answer_index": 1,
-    "reveal": "Berries! And strawberries are not.",
-    "image_prompt": "bananas"
-   },
-   {
-    "question": "Which fruit floats because it's about 25% air?",
-    "options": [
-     "Apple",
-     "Grape",
-     "Mango"
-    ],
-    "answer_index": 0,
-    "reveal": "The apple! That's why apple bobbing works.",
-    "image_prompt": "apples water"
-   },
-   {
-    "question": "What color were carrots originally?",
-    "options": [
-     "Orange",
-     "Green",
-     "Purple or yellow"
-    ],
-    "answer_index": 2,
-    "reveal": "Purple or yellow! Orange carrots became popular in the Netherlands around the 1600s.",
-    "image_prompt": "colorful carrots"
-   },
-   {
-    "question": "Where was the Caesar salad invented?",
-    "options": [
-     "Mexico",
-     "Italy",
-     "Greece"
-    ],
-    "answer_index": 0,
-    "reveal": "Mexico! In Tijuana, by Caesar Cardini, in 1924.",
-    "image_prompt": "caesar salad"
-   }
-  ]
- },
- {
   "category": "Inventions",
   "hook": "Invented by accident. All 5.",
   "questions": [
@@ -549,67 +366,6 @@
   ]
  },
  {
-  "category": "Geography",
-  "hook": "Geography that makes NO sense",
-  "questions": [
-   {
-    "question": "Which country has the most time zones?",
-    "options": [
-     "France",
-     "Russia",
-     "USA"
-    ],
-    "answer_index": 0,
-    "reveal": "France! With its overseas territories it has 12.",
-    "image_prompt": "world clocks"
-   },
-   {
-    "question": "Which is bigger?",
-    "options": [
-     "Russia",
-     "Africa",
-     "They're equal"
-    ],
-    "answer_index": 1,
-    "reveal": "Africa! It's almost twice the size of Russia.",
-    "image_prompt": "africa savanna"
-   },
-   {
-    "question": "Which country has the most islands?",
-    "options": [
-     "Sweden",
-     "Indonesia",
-     "Philippines"
-    ],
-    "answer_index": 0,
-    "reveal": "Sweden! Over 260,000 islands.",
-    "image_prompt": "sweden archipelago"
-   },
-   {
-    "question": "Which country has no permanent rivers?",
-    "options": [
-     "Morocco",
-     "Egypt",
-     "Saudi Arabia"
-    ],
-    "answer_index": 2,
-    "reveal": "Saudi Arabia!",
-    "image_prompt": "desert dunes"
-   },
-   {
-    "question": "Is Reno, Nevada west of Los Angeles?",
-    "options": [
-     "No",
-     "Yes",
-     "Exactly the same"
-    ],
-    "answer_index": 1,
-    "reveal": "Yes! Reno is further west than LA.",
-    "image_prompt": "road map"
-   }
-  ]
- },
- {
   "category": "Morocco",
   "hook": "Moroccans, prove it: 5/5",
   "questions": [
@@ -667,6 +423,250 @@
     "answer_index": 0,
     "reveal": "No! It was filmed almost entirely in California.",
     "image_prompt": "old cinema"
+   }
+  ]
+ },
+ {
+  "category": "Facts",
+  "hook": "These facts sound fake. They're not.",
+  "questions": [
+   {
+    "question": "Which is older?",
+    "options": [
+     "The Aztec Empire",
+     "Oxford University",
+     "They started the same year"
+    ],
+    "answer_index": 1,
+    "reveal": "Oxford! Teaching began there around 1096. The Aztecs founded Tenochtitlan in 1325.",
+    "image_prompt": "old university library"
+   },
+   {
+    "question": "What appeared on Earth first?",
+    "options": [
+     "Trees",
+     "Sharks",
+     "Same time"
+    ],
+    "answer_index": 1,
+    "reveal": "Sharks! About 450 million years ago. Trees came around 385 million years ago.",
+    "image_prompt": "shark underwater"
+   },
+   {
+    "question": "When was Nintendo founded?",
+    "options": [
+     "1889",
+     "1977",
+     "1949"
+    ],
+    "answer_index": 0,
+    "reveal": "1889! It started by making playing cards.",
+    "image_prompt": "playing cards table"
+   },
+   {
+    "question": "Were woolly mammoths alive when the Great Pyramid was built?",
+    "options": [
+     "Only in Egypt",
+     "No",
+     "Yes"
+    ],
+    "answer_index": 2,
+    "reveal": "Yes! A small group survived on Wrangel Island until about 4,000 years ago.",
+    "image_prompt": "snowy tundra"
+   },
+   {
+    "question": "What can honey bees learn to recognize?",
+    "options": [
+     "Nothing at all",
+     "Only colors",
+     "Human faces"
+    ],
+    "answer_index": 2,
+    "reveal": "Human faces! Experiments show bees can learn to recognize faces.",
+    "image_prompt": "honey bee flower"
+   }
+  ]
+ },
+ {
+  "category": "Animals",
+  "hook": "Animals with actual superpowers",
+  "questions": [
+   {
+    "question": "Which animal survived being exposed to outer space?",
+    "options": [
+     "Cockroach",
+     "Tardigrade",
+     "Ant"
+    ],
+    "answer_index": 1,
+    "reveal": "The tardigrade! These tiny water bears survived space exposure in 2007.",
+    "image_prompt": "microscope laboratory"
+   },
+   {
+    "question": "An ostrich's eye is bigger than its...",
+    "options": [
+     "Brain",
+     "Egg",
+     "Heart"
+    ],
+    "answer_index": 0,
+    "reveal": "Its brain!",
+    "image_prompt": "ostrich head"
+   },
+   {
+    "question": "Which mammal is pregnant the longest?",
+    "options": [
+     "Blue whale",
+     "Elephant",
+     "Giraffe"
+    ],
+    "answer_index": 1,
+    "reveal": "The elephant! Almost 22 months.",
+    "image_prompt": "baby elephant"
+   },
+   {
+    "question": "What can an axolotl regrow?",
+    "options": [
+     "Limbs and even parts of its brain",
+     "Only its tail",
+     "Nothing"
+    ],
+    "answer_index": 0,
+    "reveal": "Limbs, spinal cord, even parts of the heart and brain!",
+    "image_prompt": "axolotl"
+   },
+   {
+    "question": "What can crows remember for years?",
+    "options": [
+     "Only colors",
+     "Nothing after a day",
+     "Human faces"
+    ],
+    "answer_index": 2,
+    "reveal": "Human faces! Crows remember people who threatened them.",
+    "image_prompt": "black crow"
+   }
+  ]
+ },
+ {
+  "category": "Food",
+  "hook": "Your food has been lying to you",
+  "questions": [
+   {
+    "question": "Peanuts are actually...",
+    "options": [
+     "Tree nuts",
+     "Fruits",
+     "Legumes"
+    ],
+    "answer_index": 2,
+    "reveal": "Legumes, like beans and peas!",
+    "image_prompt": "peanuts"
+   },
+   {
+    "question": "Botanically, bananas are...",
+    "options": [
+     "Vegetables",
+     "Berries",
+     "Not fruit at all"
+    ],
+    "answer_index": 1,
+    "reveal": "Berries! And strawberries are not.",
+    "image_prompt": "bananas"
+   },
+   {
+    "question": "Which fruit floats because it's about 25% air?",
+    "options": [
+     "Apple",
+     "Grape",
+     "Mango"
+    ],
+    "answer_index": 0,
+    "reveal": "The apple! That's why apple bobbing works.",
+    "image_prompt": "apples water"
+   },
+   {
+    "question": "What color were carrots originally?",
+    "options": [
+     "Orange",
+     "Green",
+     "Purple or yellow"
+    ],
+    "answer_index": 2,
+    "reveal": "Purple or yellow! Orange carrots became popular in the Netherlands around the 1600s.",
+    "image_prompt": "colorful carrots"
+   },
+   {
+    "question": "Where was the Caesar salad invented?",
+    "options": [
+     "Mexico",
+     "Italy",
+     "Greece"
+    ],
+    "answer_index": 0,
+    "reveal": "Mexico! In Tijuana, by Caesar Cardini, in 1924.",
+    "image_prompt": "caesar salad"
+   }
+  ]
+ },
+ {
+  "category": "Geography",
+  "hook": "Geography that makes NO sense",
+  "questions": [
+   {
+    "question": "Which country has the most time zones?",
+    "options": [
+     "France",
+     "Russia",
+     "USA"
+    ],
+    "answer_index": 0,
+    "reveal": "France! With its overseas territories it has 12.",
+    "image_prompt": "world clocks"
+   },
+   {
+    "question": "Which is bigger?",
+    "options": [
+     "Russia",
+     "Africa",
+     "They're equal"
+    ],
+    "answer_index": 1,
+    "reveal": "Africa! It's almost twice the size of Russia.",
+    "image_prompt": "africa savanna"
+   },
+   {
+    "question": "Which country has the most islands?",
+    "options": [
+     "Sweden",
+     "Indonesia",
+     "Philippines"
+    ],
+    "answer_index": 0,
+    "reveal": "Sweden! Over 260,000 islands.",
+    "image_prompt": "sweden archipelago"
+   },
+   {
+    "question": "Which country has no permanent rivers?",
+    "options": [
+     "Morocco",
+     "Egypt",
+     "Saudi Arabia"
+    ],
+    "answer_index": 2,
+    "reveal": "Saudi Arabia!",
+    "image_prompt": "desert dunes"
+   },
+   {
+    "question": "Is Reno, Nevada west of Los Angeles?",
+    "options": [
+     "No",
+     "Yes",
+     "Exactly the same"
+    ],
+    "answer_index": 1,
+    "reveal": "Yes! Reno is further west than LA.",
+    "image_prompt": "road map"
    }
   ]
  },

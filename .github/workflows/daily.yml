@@ -2,8 +2,8 @@ name: Daily TikTok quiz
 
 on:
   schedule:
-    - cron: '0 12 * * *'   # every day 12:00 UTC (13:00 Casablanca)
-    - cron: '0 18 * * *'   # every day 18:00 UTC (19:00 Casablanca)
+    - cron: '17 11 * * *'  # 12:17 Casablanca (off the busy top of the hour; GitHub can still start late)
+    - cron: '17 17 * * *'  # 18:17 Casablanca
   workflow_dispatch:
     inputs:
       dry_run:
@@ -11,7 +11,7 @@ on:
         type: boolean
         default: false
       quiz_index:
-        description: 'Force a quiz number 0-29 (leave empty for the daily rotation)'
+        description: 'Force a quiz number 0-59 (leave empty for the rotation)'
         required: false
         default: ''
 

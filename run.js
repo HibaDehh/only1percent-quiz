@@ -1,16 +1,17 @@
 // Daily job: pick today's quiz -> render MP4 -> publish it as a GitHub release asset -> post to TikTok via Zernio.
 // Env: ZERNIO_API_KEY, ZERNIO_ACCOUNT_ID, GITHUB_REPOSITORY, GH_TOKEN (set by the workflow)
 //      DRY_RUN=true  -> render + upload, but don't post to TikTok
-//      QUIZ_INDEX=n  -> force a quiz (0-29) instead of the daily rotation
+//      QUIZ_INDEX=n  -> force a quiz instead of the rotation (doesn't move the counter)
+// The rotation counter lives in state.json on the "videos" release: it only moves after a successful post,
+// so late or repeated runs can never post the same quiz twice.
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { renderQuiz } = require('./render');
 
 const QUIZZES = require('./quizzes.json');
-const START = Date.UTC(2026, 11, 26); // Dec 26 2026 = first day of the rotation
-const START_INDEX = -1;               // two posts a day: Dec 26 evening = quizzes.json[0], then +1 per post
-const MIDDAY_HOUR_UTC = 15;           // runs before 15:00 UTC are the midday post, later ones the evening post
+const MIN_GAP_HOURS = 4;              // a scheduled run skips if the last post was more recent than this
+const STATE_FILE = 'state.json';
 const RELEASE_TAG = 'videos';
 const KEEP_VIDEOS = 14;
 
@@ -19,12 +20,20 @@ const CAPTION = q => `${q.hook} \u{1F9E0} How many did you get? Comment your sco
 
 const gh = args => execFileSync('gh', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 
-function todaysIndex() {
-  if (process.env.QUIZ_INDEX) return Number(process.env.QUIZ_INDEX) % QUIZZES.length;
-  const days = Math.floor((Date.now() - START) / 86400000);
-  const slot = new Date().getUTCHours() < MIDDAY_HOUR_UTC ? 0 : 1;
-  const n = START_INDEX + days * 2 + slot;
-  return ((n % QUIZZES.length) + QUIZZES.length) % QUIZZES.length;
+function readState() {
+  const repo = process.env.GITHUB_REPOSITORY;
+  try {
+    fs.rmSync(STATE_FILE, { force: true });
+    gh(['release', 'download', RELEASE_TAG, '-R', repo, '-p', STATE_FILE, '--clobber']);
+    return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
+  } catch (e) {
+    throw new Error('Could not read state.json from the videos release: ' + e.message);
+  }
+}
+
+function saveState(state) {
+  fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 1));
+  gh(['release', 'upload', RELEASE_TAG, STATE_FILE, '-R', process.env.GITHUB_REPOSITORY, '--clobber']);
 }
 
 function publish(file, name) {
@@ -61,7 +70,14 @@ async function postToTikTok(videoUrl, caption) {
 }
 
 (async () => {
-  const idx = todaysIndex();
+  const forced = process.env.QUIZ_INDEX !== undefined && process.env.QUIZ_INDEX !== '';
+  const local = process.env.LOCAL_ONLY === 'true';
+  const state = local ? { next: 0, history: [] } : readState();
+  if (!forced && !local && process.env.GITHUB_EVENT_NAME === 'schedule' && state.last_post) {
+    const hours = (Date.now() - Date.parse(state.last_post)) / 3600000;
+    if (hours < MIN_GAP_HOURS) { console.log(`Last post was ${hours.toFixed(1)} h ago (< ${MIN_GAP_HOURS} h): skipping this run.`); return; }
+  }
+  const idx = forced ? Number(process.env.QUIZ_INDEX) % QUIZZES.length : state.next % QUIZZES.length;
   const quiz = QUIZZES[idx];
   const date = new Date().toISOString().slice(0, 13).replace('T', '-'); // e.g. 2026-12-27-12
   const name = `quiz-${date}-${String(idx + 1).padStart(2, '0')}.mp4`;
@@ -79,4 +95,9 @@ async function postToTikTok(videoUrl, caption) {
   if (process.env.DRY_RUN === 'true') { console.log('DRY_RUN: not posting to TikTok'); return; }
   const res = await postToTikTok(url, CAPTION(quiz));
   console.log('Posted to TikTok via Zernio:', res.slice(0, 300));
+  if (!forced) state.next = (idx + 1) % QUIZZES.length;
+  state.last_post = new Date().toISOString();
+  state.history = [...(state.history || []), { at: state.last_post, quiz: idx, hook: quiz.hook }].slice(-60);
+  saveState(state);
+  console.log(`Next quiz: #${(state.next % QUIZZES.length) + 1}`);
 })().catch(e => { console.error(e); process.exit(1); });

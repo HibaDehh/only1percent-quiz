@@ -22,14 +22,16 @@ const gh = args => execFileSync('gh', args, { encoding: 'utf8', stdio: ['ignore'
 
 function readState() {
   const repo = process.env.GITHUB_REPOSITORY;
-  try {
-    fs.rmSync(STATE_FILE, { force: true });
-    gh(['release', 'download', RELEASE_TAG, '-R', repo, '-p', STATE_FILE, '--clobber']);
-    return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
-  } catch (e) {
+  let names = [];
+  try { names = JSON.parse(gh(['release', 'view', RELEASE_TAG, '-R', repo, '--json', 'assets'])).assets.map(a => a.name); }
+  catch (e) { console.log('No videos release yet'); }
+  if (!names.includes(STATE_FILE)) {
     console.log('No state.json on the release yet, starting from state-seed.json');
     return JSON.parse(fs.readFileSync(path.join(__dirname, 'state-seed.json'), 'utf8'));
   }
+  fs.rmSync(STATE_FILE, { force: true });
+  gh(['release', 'download', RELEASE_TAG, '-R', repo, '-p', STATE_FILE, '--clobber']); // throws -> run fails, nothing posted
+  return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
 }
 
 function saveState(state) {

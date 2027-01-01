@@ -27,7 +27,8 @@ function readState() {
     gh(['release', 'download', RELEASE_TAG, '-R', repo, '-p', STATE_FILE, '--clobber']);
     return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
   } catch (e) {
-    throw new Error('Could not read state.json from the videos release: ' + e.message);
+    console.log('No state.json on the release yet, starting from state-seed.json');
+    return JSON.parse(fs.readFileSync(path.join(__dirname, 'state-seed.json'), 'utf8'));
   }
 }
 

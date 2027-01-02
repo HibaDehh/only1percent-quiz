@@ -183,10 +183,14 @@ async function renderQuiz(quiz, outFile, workDir) {
   const browser = await puppeteer.launch({ executablePath: CHROME, args: ['--no-sandbox', '--disable-dev-shm-usage', '--font-render-hinting=none'] });
   try {
     // backgrounds (downloaded in parallel)
-    const prompts = ['a colorful game show stage with spotlights and confetti', ...quiz.questions.map(q => q.image_prompt), 'a cheering cartoon audience throwing confetti'];
+    // cover (intro) = a photo of the quiz's own topic, so every video looks different on the profile grid
+    const quizSeed = [...quiz.hook].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const cover = quiz.cover_prompt || quiz.questions[0].image_prompt;
+    const prompts = [cover, ...quiz.questions.map(q => q.image_prompt), quiz.questions[quiz.questions.length - 1].image_prompt];
+    const seeds = [quizSeed + 3, ...quiz.questions.map((_, i) => 1001 + i), quizSeed + 7];
     const bgFiles = await Promise.all(prompts.map(async (p, i) => {
       const f = path.join(workDir, `bg${i}.jpg`);
-      if (await fetchImage(p + STYLE, 1000 + i, f)) return f;
+      if (await fetchImage(p + STYLE, seeds[i], f)) return f;
       const pg = await browser.newPage(); await pg.setViewport({ width: W, height: H });
       await pg.setContent(fallbackBg(i)); const pf = path.join(workDir, `bg${i}.png`);
       await pg.screenshot({ path: pf }); await pg.close(); return pf;

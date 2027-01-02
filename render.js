@@ -8,7 +8,7 @@ const puppeteer = require('puppeteer-core');
 const W = 1080, H = 1920, FPS = 30;
 const CHROME = process.env.CHROME_PATH || '/usr/bin/chromium';
 const PIPER_VOICE = process.env.PIPER_VOICE || '/voices/en_US-lessac-medium.onnx';
-const TTS = process.env.TTS || 'piper'; // 'piper' or 'mock' (beep, for local tests)
+const TTS = process.env.TTS || 'piper'; // 'kokoro' (natural), 'piper' (fallback) or 'mock' (beep, for local tests)
 const IMAGES = process.env.IMAGES || 'pollinations'; // 'pollinations' or 'none'
 const L = ['A', 'B', 'C'];
 
@@ -129,7 +129,12 @@ async function tts(text, file) {
   } else {
     const txt = file.replace(/\.wav$/, '.txt');
     fs.writeFileSync(txt, text);
-    await run('python3', ['-m', 'piper', '-m', PIPER_VOICE, '--length-scale', process.env.VOICE_SPEED || '0.9', '-i', txt, '-f', file]);
+    let done = false;
+    if (TTS === 'kokoro') {
+      try { await run('python3', [path.join(__dirname, 'tools', 'tts.py'), txt, file]); done = true; }
+      catch (e) { console.warn('kokoro failed, using piper:', String(e.message || e).slice(0, 200)); }
+    }
+    if (!done) await run('python3', ['-m', 'piper', '-m', PIPER_VOICE, '--length-scale', '0.9', '-i', txt, '-f', file]);
   }
   return duration(file);
 }
